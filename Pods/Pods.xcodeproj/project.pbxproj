@@ -1,0 +1,1117 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0190325171136806FB0C493FE01F5E98 /* LookinConnectionAttachment.m in Sources */ = {isa = PBXBuildFile; fileRef = BBEF2DDBD12CA14EEF977185AABAF862 /* LookinConnectionAttachment.m */; };
+		01FBFB2AD07E2F3E517518616B912184 /* LookinCustomDisplayItemInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 5EA66A3A3D0D07DC8D7DD3CBC50E7441 /* LookinCustomDisplayItemInfo.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		05D8BD8FBB2C664A81FE34A7744F95A3 /* LookinCustomAttrModification.h in Headers */ = {isa = PBXBuildFile; fileRef = 86EC4EF2F98A449F08B31FF606710568 /* LookinCustomAttrModification.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		06F0AEF52F5997143F486FA2FCFFE85F /* NSSet+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F1097F214A28195609AF5DAE4A44E11 /* NSSet+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		08465F6946EB63DDFFCB529D0988759F /* LookinAttributesGroup.h in Headers */ = {isa = PBXBuildFile; fileRef = D782D579EC0A1D9F0E64464E25C22EC1 /* LookinAttributesGroup.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		08B077B4C3B247D42FE50D3E9409C24A /* LookinServer-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 560BAD82A207B073574F79EE3E2D09CC /* LookinServer-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0BEFC25437CFC0AF4420EB272132837F /* LKS_RequestHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C8D708E208FDB22026D334067507AF5 /* LKS_RequestHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		111FD6B555EFB26143109B14664654BB /* LKS_CustomDisplayItemsMaker.h in Headers */ = {isa = PBXBuildFile; fileRef = CD89AEB9FF95E398BD35DE24C821E2D0 /* LKS_CustomDisplayItemsMaker.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		11D1683B027EBACE8A3DA91E05423FED /* UITextField+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2CBD37285B64AAF36173CF8E0EF69EF7 /* UITextField+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		122F9F3E50608F6B3526773503E45FCD /* LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = E19D3BA998D6B6CBD6316C23C735428D /* LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		14CA374AF04388A629D4C6269BFB7281 /* LookinAttribute.h in Headers */ = {isa = PBXBuildFile; fileRef = E761AB9EC1B4F54AF3A4792A4939A440 /* LookinAttribute.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		154319B7739E65ED5342F434648E607B /* UIImageView+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 3391887799EBE217C55CD1487F3EE9A2 /* UIImageView+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		16059A1D9A991E36FB49E2D1546CDDF2 /* Pods-YueYue-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E779F339B0C95D1B0A567EDFBED8A812 /* Pods-YueYue-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		17B2F6E80D07F832DEAA76FFCB8B9ED5 /* LookinHierarchyFile.m in Sources */ = {isa = PBXBuildFile; fileRef = 10DC790F5E05399F7FBA7227839D46EB /* LookinHierarchyFile.m */; };
+		18F5D3EB7FD3D27D55D7708F162479D2 /* LookinAttrType.h in Headers */ = {isa = PBXBuildFile; fileRef = 81594E76AEBDF8BFABAA996731C93187 /* LookinAttrType.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1D483082F0AF7C051D9BAFABC93E5B90 /* UITableView+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 4EC6E1F814E420027A32F46E4BECFE18 /* UITableView+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1DD49ED215BD0DCC2135933B8DEFE3F1 /* LKS_CustomAttrSetterManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F4B57253BED74D0F5B429C132254170 /* LKS_CustomAttrSetterManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2562C7895EBA065780C607541F31F265 /* LookinDisplayItemDetail.h in Headers */ = {isa = PBXBuildFile; fileRef = 6F786DAA037BE5F381DDB6B04C21BACE /* LookinDisplayItemDetail.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2749739CEAD2F62AA996B60EDEB57782 /* LookinDisplayItem.h in Headers */ = {isa = PBXBuildFile; fileRef = 000509247F1C7EE61DDC710681ACBDA9 /* LookinDisplayItem.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		279A07E3050A15AF05FDBF87496A97C4 /* LKS_HierarchyDisplayItemsMaker.m in Sources */ = {isa = PBXBuildFile; fileRef = E92F5C358383B802F1F70CD33FCD52B5 /* LKS_HierarchyDisplayItemsMaker.m */; };
+		2918A656DA1BF2D2B8CE2AA6C056014C /* LKS_AttrModificationPatchHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 82DD4BF6A8CB31A4F22108928282910B /* LKS_AttrModificationPatchHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2AA4880B1AFCEF117421A996660B2049 /* LKS_CustomDisplayItemsMaker.m in Sources */ = {isa = PBXBuildFile; fileRef = EAF4AC37A22166E0BE7BBD4689425340 /* LKS_CustomDisplayItemsMaker.m */; };
+		2F4CEE32E6542869A5BA2C603065D237 /* LKS_ExportManager.m in Sources */ = {isa = PBXBuildFile; fileRef = D2A4D8384E14ACD2C2C3CB312F03089D /* LKS_ExportManager.m */; };
+		3212E23CFA7823EBA720DAC183C29A25 /* Lookin_PTUSBHub.m in Sources */ = {isa = PBXBuildFile; fileRef = 61A503A11EFA9AAD9AA4FB286799FBAC /* Lookin_PTUSBHub.m */; };
+		334162B2FAD590BD4221E5BA0F3FDB39 /* UIVisualEffectView+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = DF2CB93C42BF103A42317BD1F82B1601 /* UIVisualEffectView+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3375710E0E06CB49D44E8048CC251660 /* Lookin_PTChannel.h in Headers */ = {isa = PBXBuildFile; fileRef = 48D923E819FEE0AC279CA4428148CD6A /* Lookin_PTChannel.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		34DD10A7FE31CCD338D4D010BB3809C3 /* LookinHierarchyFile.h in Headers */ = {isa = PBXBuildFile; fileRef = A5D778BAFC390B458FBE8C2652C9CA08 /* LookinHierarchyFile.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		352696FBB9B5B37A1375AA6A8989C191 /* LookinDefines.h in Headers */ = {isa = PBXBuildFile; fileRef = DAB60DD1B3EC265B4AB53A615E7A0CB2 /* LookinDefines.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3774107588F234211A490198DF28C2A6 /* LKS_CustomAttrModificationHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = B35C40900CD09A3094F453828F90D7AE /* LKS_CustomAttrModificationHandler.m */; };
+		38D3826C5729025C582BF34EA2BE1F9A /* LookinConnectionAttachment.h in Headers */ = {isa = PBXBuildFile; fileRef = 8477A8E4DA96C21CDE2C2D0527E0A771 /* LookinConnectionAttachment.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		394B14929DFB4D9324B55EC1D43A28CA /* LKS_InbuiltAttrModificationHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = CD0145B35CFE0E18F798299D4CE99058 /* LKS_InbuiltAttrModificationHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3A84BBA0D958CD3FC5D1F311A629CAC2 /* LookinCodingValueType.h in Headers */ = {isa = PBXBuildFile; fileRef = 2E07210884C73F253F17A956236A9983 /* LookinCodingValueType.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3F2FB8194727DEDE541277D5A2667B90 /* LookinCustomAttrModification.m in Sources */ = {isa = PBXBuildFile; fileRef = 217DB67D9FF97E54DACEF898A3D9A555 /* LookinCustomAttrModification.m */; };
+		3F4E0A0FE35516CB42946A68CA6784B5 /* LookinStaticAsyncUpdateTask.m in Sources */ = {isa = PBXBuildFile; fileRef = 3607F5539707605EABB5E6CD26110B6B /* LookinStaticAsyncUpdateTask.m */; };
+		3FD05CC309366F77299864BFC6E908BC /* LKS_HierarchyDetailsHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 05CF883A40BDCAD66587EA8DA8710E62 /* LKS_HierarchyDetailsHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4355301E4A57B5087C344F1E98B70BDE /* LookinServerDefines.h in Headers */ = {isa = PBXBuildFile; fileRef = A16A29D5EA6BDD0660B3BAB56F522705 /* LookinServerDefines.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4779A2CBE6C89109AF127E866FC6F93D /* LookinHierarchyInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 8D9903A1BB53577A86A973DFEA01540A /* LookinHierarchyInfo.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4C7980F930D6830D4E0952AE3D08DEA3 /* LKS_ObjectRegistry.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A2EC4E06C80DDC1FDFE71ADD01433CC /* LKS_ObjectRegistry.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		53FBDFB4F9396DFC3B117E51C54ABFFB /* UIImageView+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 7BF3A8BD979E681A49D681551AED7D4F /* UIImageView+LookinServer.m */; };
+		540FB57CF2BFA486CE6AEAF11BD81761 /* NSString+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = BA8468851106BDD357F07CFC5AC567C5 /* NSString+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		54B6A508E1531B469FF4A4D7952CE5C8 /* Color+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = B0BB31DCE7CBCC1FC0FA868E9B81C622 /* Color+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		54D083FC6FA638E20926DFB3E4C42D73 /* LKS_AttrGroupsMaker.m in Sources */ = {isa = PBXBuildFile; fileRef = B2B356BD6B03921A225F98E406AAF6E0 /* LKS_AttrGroupsMaker.m */; };
+		56DF718422CB9BCDAEC82D8F9DF1AAB1 /* LookinAttrIdentifiers.h in Headers */ = {isa = PBXBuildFile; fileRef = 73B47D9B710691A871D6BF8622C5BE24 /* LookinAttrIdentifiers.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		57620CB99B5DB863AF9EC3BAFB1D799B /* Lookin_PTPrivate.h in Headers */ = {isa = PBXBuildFile; fileRef = 958E3853796991FC5F15B34B06CFC4DE /* Lookin_PTPrivate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		58B2A627F6F2AF959999D9C0C3CDE12C /* LKSConfigManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BBB7EF196E66E7A2A1547542FE348F8C /* LKSConfigManager.m */; };
+		59DAEDEA852E9D9E25D8F2ABCDEC48E2 /* LookinConnectionResponseAttachment.m in Sources */ = {isa = PBXBuildFile; fileRef = DFAA2D54D1AF83D38DA10616C0F59756 /* LookinConnectionResponseAttachment.m */; };
+		5A8900C6E708EBB11AFA30EAB25F8F2C /* LookinObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 603F87AA9F12BBC94A60C9F12746D257 /* LookinObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5BCB80AD5D36B28047F026B39AA5B19A /* LKS_CustomAttrGroupsMaker.h in Headers */ = {isa = PBXBuildFile; fileRef = FED9FF99E35267C1E576A6713DB5DA35 /* LKS_CustomAttrGroupsMaker.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5DFBEF4491D11F45766702971631E8CE /* Image+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = F50508D59037F3B0F92D541F73900AF3 /* Image+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5FA039AC2CC427F230D6BEFBFA7D07FB /* LookinIvarTrace.m in Sources */ = {isa = PBXBuildFile; fileRef = 73833ADEEC0139F70DF6ABBA569F9559 /* LookinIvarTrace.m */; };
+		627B89B0BD86BD13CAE07D536992D686 /* LookinAttributeModification.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BE9FD80A6B143158991C0CAC9E5FB77 /* LookinAttributeModification.m */; };
+		62AA33CC85998832F92A3349077D0FD9 /* NSArray+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = D0FEDF956D27C9C792BFAB49AC5A891C /* NSArray+Lookin.m */; };
+		64A41EB44A4CB488735828B2501A63FF /* UITextView+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = E1EE243C9DA6421CEF3861F97B50901A /* UITextView+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		66053BC2D968270B67504F32B7F0A4B3 /* LookinAttribute.m in Sources */ = {isa = PBXBuildFile; fileRef = 44DB61F8DFE67D6091CAAD50316CDD8A /* LookinAttribute.m */; };
+		67E57CFC464DCB1984248F185848B9F9 /* LookinServer-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F68BA2C0E2C95021E7B487CAC455BB01 /* LookinServer-dummy.m */; };
+		6960CADEE1FCA09203685D4D077FB94C /* UILabel+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 4B47BBC20E4217C2043B6B81FCFB565B /* UILabel+LookinServer.m */; };
+		6C7833CE97CAD011B05AFAF9691CCF33 /* UIViewController+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 9FBA8FED246190BAB25F3E23759353AC /* UIViewController+LookinServer.m */; };
+		6D0D65960401456E6EE0966D9017D71C /* Pods-YueYue-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 11A438B810E45862B5649637A148D04F /* Pods-YueYue-dummy.m */; };
+		6DADFFF6053188E8FD1EED09DBB616EA /* UIView+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 763F08D7BC963B1E713DB0C4C569E9D8 /* UIView+LookinServer.m */; };
+		6F5FC3B94DDA093641A93A6BFCF08D0E /* LookinEventHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 733A49574E8314421C1246B77B741A63 /* LookinEventHandler.m */; };
+		73AB229E7F732C90B87C046E65EA680E /* LKS_GestureTargetActionsSearcher.m in Sources */ = {isa = PBXBuildFile; fileRef = 936481D4D3B40471B897C6B3FF5D12A9 /* LKS_GestureTargetActionsSearcher.m */; };
+		759F218B01B48F1177F4F4C067EC1BC7 /* LookinObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A97811B9CD060878D4DC8EFF189E2EC /* LookinObject.m */; };
+		78187633659C8E224D3EA86C63AECE1D /* UIViewController+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = CAEACA55FDC63E35155590B517D2807B /* UIViewController+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		79FE373184989132F7E034C2085ABCD9 /* LookinTuple.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A4A2F137B91B38FAAC605B3AD453AAB /* LookinTuple.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		848659D33485FCC990D8703622AE3D45 /* LKS_GestureTargetActionsSearcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 03CFC86B329F247B7B5691C4B65173B5 /* LKS_GestureTargetActionsSearcher.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		883077D6EFA96BCE82FD89442EF3E6EC /* Lookin_PTUSBHub.h in Headers */ = {isa = PBXBuildFile; fileRef = DA31486CF794B0412D24118536FF062D /* Lookin_PTUSBHub.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8F1604A13219AF6A6E3031321F873090 /* LKS_MultiplatformAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = F061113A0E5ADF002B712A71CDEC1258 /* LKS_MultiplatformAdapter.m */; };
+		8FE01075D778FCE698009B9A79ED922A /* LookinStaticAsyncUpdateTask.h in Headers */ = {isa = PBXBuildFile; fileRef = C02B1FD7E7F385A66D9D45207823ED58 /* LookinStaticAsyncUpdateTask.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		91EC0626F6AEFFB50E24DD078B9EDECA /* LookinWeakContainer.h in Headers */ = {isa = PBXBuildFile; fileRef = 9298806BDBDFDDB69E33460F53980642 /* LookinWeakContainer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		936478FA02561E9A2F8099626E317D2C /* CALayer+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = 807706B2847146DECD01AB5D581C40A1 /* CALayer+Lookin.m */; };
+		959EED61E982AAD0A8FBBCEFC1E8A973 /* LKS_SwiftTraceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD9BDF5E3E760BCE387C9EBB03DC038 /* LKS_SwiftTraceManager.swift */; };
+		979514F9EAE7FBE67FB2B5C3E376C50D /* LKS_CustomAttrSetterManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 529376BEB3B177AC041A3A803AFDD2C9 /* LKS_CustomAttrSetterManager.m */; };
+		998FBD56C3A4D0887E9700560389B88C /* LookinDisplayItemDetail.m in Sources */ = {isa = PBXBuildFile; fileRef = 494F3F2786F18CE427E595C383BC17CB /* LookinDisplayItemDetail.m */; };
+		9A5B54D1BEAF255FAF342C0C50DD2512 /* UIBlurEffect+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 6405AAC2699F52AEF9BBA1F62FB08AFE /* UIBlurEffect+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A27B5F44C15E49FBACAC0C6BB0BA37FB /* LKS_ObjectRegistry.m in Sources */ = {isa = PBXBuildFile; fileRef = 9AACBB85212E3214A6047A92D5BE661C /* LKS_ObjectRegistry.m */; };
+		A2EAF273BDFD4923AC1593CA522E0312 /* LookinAppInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = BE38B64F5668C1DB950FBC5C2BF7381F /* LookinAppInfo.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A8C37F077E35284B6C5B12B382441200 /* LookinHierarchyInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 457DE268F9AAB4539C324295542BC4EF /* LookinHierarchyInfo.m */; };
+		A96BAF06C0713B779C8381BB42B99C3D /* LKS_ConnectionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D771D4D94D26EA1762016443A434566 /* LKS_ConnectionManager.m */; };
+		ABC32F76F1B3FFCF1F37DB6663A784EE /* LKS_EventHandlerMaker.m in Sources */ = {isa = PBXBuildFile; fileRef = A39B87825ED80C3E4A86EFC8AD8EDBFA /* LKS_EventHandlerMaker.m */; };
+		B0346EF966DDD1221CCD50AD68263AE9 /* LKS_Helper.m in Sources */ = {isa = PBXBuildFile; fileRef = 7658CC8912E0A3B9FE204EB44E09732A /* LKS_Helper.m */; };
+		B25DF914C3FFAE3BCB6A0236BD8E35A6 /* Lookin_PTChannel.m in Sources */ = {isa = PBXBuildFile; fileRef = C9D2D95FFD4EA8E5FD56BBF9B2FD40D8 /* Lookin_PTChannel.m */; };
+		B40B619D9139563C43FC8BDA774CF3C2 /* NSObject+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = 35466DB2371AA1D415C36AEDFCE46A49 /* NSObject+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B5D045158F9DBA50EDF8D62771147E23 /* LookinAttributeModification.h in Headers */ = {isa = PBXBuildFile; fileRef = A6BB372E78D3A10077916F5BB5965852 /* LookinAttributeModification.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B5D1FD66B78CA4A4E2CE580E4C415ED5 /* LKS_ExportManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 7077CDA4F2C56F4B6A56E748563E6261 /* LKS_ExportManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B9DDB60645896D9326157D4D88FB131B /* LookinAutoLayoutConstraint.m in Sources */ = {isa = PBXBuildFile; fileRef = DDF7E18C24DE2ABB186FB96B2ADAC305 /* LookinAutoLayoutConstraint.m */; };
+		BA008EB184D7780274A133C90098FB5D /* LKS_Helper.h in Headers */ = {isa = PBXBuildFile; fileRef = 160831454495CEA6BC146AFC8A988A64 /* LKS_Helper.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BA411D18395CC81E9035ECAD2C2F054B /* UIColor+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 260ACED4E0CAF1D78B002EC3FC21DDB4 /* UIColor+LookinServer.m */; };
+		BB9F47292867130DFA0FA650A7620247 /* UITextField+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 25EA593B9F9FD0B335AB33CDDA5C9EC9 /* UITextField+LookinServer.m */; };
+		BC1399430E94EE0B32115FE7D4C26E86 /* LKS_EventHandlerMaker.h in Headers */ = {isa = PBXBuildFile; fileRef = AC6498864CD397F07A69C0D9BB217A6D /* LKS_EventHandlerMaker.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BC710293FCA50BC27AF3B7A8D35FBAB8 /* LookinWeakContainer.m in Sources */ = {isa = PBXBuildFile; fileRef = 90EFCEC47CA27C63851C614E3E528254 /* LookinWeakContainer.m */; };
+		BE92828877A2045AB71BFF4DD79B3BCC /* UIBlurEffect+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = DB3CE6235CA8F6CA57234066BEBE43C8 /* UIBlurEffect+LookinServer.m */; };
+		BF740798312E5D7FBBFD43DE2F76C0BD /* LKS_TraceManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 8E94344B248239B771DE648B579B47A1 /* LKS_TraceManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C39872F7F8EF101C3DD5B8A99EB7E012 /* LKSConfigManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 628C579BC225F1D5431CEABFF3A9DEBD /* LKSConfigManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C3FC74FCA265DCC395BF2CB5C5A3A4DF /* UILabel+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 432ABC0EDE5F3DF22663FBCDC1721B73 /* UILabel+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C579E0EC7BA31F037BE8CDFA32CE242D /* UIColor+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 45AB5DD72737DF6CE90EB2EC45F144E3 /* UIColor+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C5EBA2F9D23EA747D902A9E39A3BCF99 /* Image+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = FE0C1788907097D85BD70679DBAC3192 /* Image+Lookin.m */; };
+		C67E24FDE68091EAC4B32A7C8FB352A6 /* UIImage+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 9472C75B0D51B98BAD310CC43B01F0DB /* UIImage+LookinServer.m */; };
+		C87B6EBA5CE5DC4C8886545F94CC8582 /* Lookin_PTProtocol.m in Sources */ = {isa = PBXBuildFile; fileRef = 008D986149C4119B25BAC5054B1F56D1 /* Lookin_PTProtocol.m */; };
+		C8BDF5C4A0C3DAAD6C986F130E554027 /* LookinEventHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 0F57C4961FD5165A297E1606DEE326C3 /* LookinEventHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C9EDDFF75997808FBC6C66E44FD34FA0 /* NSString+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = B1723FE6CD7982E4F775C570E5700D22 /* NSString+Lookin.m */; };
+		CCF1942C78AA3794B1965490B7594BE1 /* Peertalk.h in Headers */ = {isa = PBXBuildFile; fileRef = 623585984008AE2DDD8E56C8D7AC19C3 /* Peertalk.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CD5CBDD83FF5B56CF44CE248B1884318 /* UIVisualEffectView+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = C56B21682EFC81548E96F5707866A316 /* UIVisualEffectView+LookinServer.m */; };
+		CDFABF3E2FB09C944B81A8A01481EE9B /* LookinAttrIdentifiers.m in Sources */ = {isa = PBXBuildFile; fileRef = D7BE78D936A2DAFE3F1BAB8CF91A3A23 /* LookinAttrIdentifiers.m */; };
+		CE3A1686BB4B6266527992D95FEE90A2 /* NSObject+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 9DB8E1B266C7E3B8D27D531953361358 /* NSObject+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CE6EC85EE33A06EE6462D52B73916C66 /* LookinAttributesGroup.m in Sources */ = {isa = PBXBuildFile; fileRef = E18A4E32CF9D31ED99644ECDFFC2C751 /* LookinAttributesGroup.m */; };
+		CE95B441212E56FE74D58BACFAA10308 /* LKS_AttrGroupsMaker.h in Headers */ = {isa = PBXBuildFile; fileRef = C2A1D3A57FC56E729C3F901AF77D6612 /* LKS_AttrGroupsMaker.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CEE699FC7DFB940FF6FD7F186795B504 /* LookinAttributesSection.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BB781136096B5886F1974165F11E129 /* LookinAttributesSection.m */; };
+		D434E83FD60870AFE30349C0A6D04766 /* LKS_RequestHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = B20A0D621CF7E7C1EF6246BBBA8B8460 /* LKS_RequestHandler.m */; };
+		D5FDFA0F9078ECA7DDB05A8B385992E7 /* LKS_CustomAttrModificationHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 45E08855236895600D751216B9779577 /* LKS_CustomAttrModificationHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D6FFF87CCF8B94867EA668ACF0E50182 /* LKS_AttrModificationPatchHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = DCBD0095100C361B2F90B600582451FF /* LKS_AttrModificationPatchHandler.m */; };
+		D7BBF5FB0B0CBCE5A73F6A10BF017A03 /* LKS_MultiplatformAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = AE296961920E497295A640A811BF6D03 /* LKS_MultiplatformAdapter.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D8B0F9DDCBB47901374F369D1453B23A /* Lookin_PTProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 3983D2DDF3837667B5DA80E13D9A286A /* Lookin_PTProtocol.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DB39E7B139EAEAA54AABBBE22D75DC35 /* LookinIvarTrace.h in Headers */ = {isa = PBXBuildFile; fileRef = 281D790A2F76AE8ACEB19674BBE3865A /* LookinIvarTrace.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DBFB5F6457E912A3B6880BAC8E50BB63 /* LKS_TraceManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 944FC8DB67D6380BC4940A3BB25FC8D3 /* LKS_TraceManager.m */; };
+		DC805837F439CF24A202B0B063630B60 /* CALayer+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = 143783744D0A88CA22369DB088B36A2F /* CALayer+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E00D72897CA1A9DA1FBEB6118BC110F3 /* LookinAttributesSection.h in Headers */ = {isa = PBXBuildFile; fileRef = 852921D35BCB02C6689FED948D17835A /* LookinAttributesSection.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E0E2E9AC576A866A16C5432685BFE3E0 /* LKS_CustomAttrGroupsMaker.m in Sources */ = {isa = PBXBuildFile; fileRef = E1232BEF334EBF37AF5C9B101CDAB847 /* LKS_CustomAttrGroupsMaker.m */; };
+		E2394C23702656504D2A29D0CA21C6A6 /* LKS_ConnectionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 74456FAB6BD0C685AB38A41F1616E2FF /* LKS_ConnectionManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E383739DF950BC97CD0D01DC65BCF223 /* CALayer+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 3D0BD046481B2DD2C7311B0E2FF43AEE /* CALayer+LookinServer.m */; };
+		E5A13E6DF5FCA20CB23F772BB61A5C77 /* LookinCustomDisplayItemInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 29FD18D6CB4E3E27323A30EC53702BF9 /* LookinCustomDisplayItemInfo.m */; };
+		E69E12A187CAA775C00E892A03EC5E01 /* CALayer+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 93042781A262316459FBB1FE3A385AF8 /* CALayer+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E722AACA9865896AD301694C5EBCB7D7 /* LookinDashboardBlueprint.h in Headers */ = {isa = PBXBuildFile; fileRef = 146480728A4477035413F6647107B15D /* LookinDashboardBlueprint.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E7905F322F82503F2BFFA4B3D285C8BB /* Color+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E88E7B94E86C1281EA2BF374223E5B5 /* Color+Lookin.m */; };
+		E798C0B41BB6DBAFF415209B1FEA2508 /* LookinAppInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 66FB5B5B7955BA949072B8A44D8776FD /* LookinAppInfo.m */; };
+		E86DBEAF25228AEDAF71D4F3CEE07156 /* LookinDashboardBlueprint.m in Sources */ = {isa = PBXBuildFile; fileRef = BCEDDF782FD84C882884FCF6B3205314 /* LookinDashboardBlueprint.m */; };
+		E8EFA7495B383B01BF7D3D5DED1F11AE /* UITableView+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 43FD2C67F5F647B2D2C94752BC111E76 /* UITableView+LookinServer.m */; };
+		E948D873F65721F45FECEB80152E3146 /* LookinConnectionResponseAttachment.h in Headers */ = {isa = PBXBuildFile; fileRef = EFF07F5761D19BC32597E5FADAB8DB31 /* LookinConnectionResponseAttachment.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EA49916CDE668F82ACA680B3F282FA45 /* NSSet+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = F6CEA7793D226E12A3B02483ADABAA20 /* NSSet+Lookin.m */; };
+		EBA10C33CA6F8DC934E256431AF6DC73 /* UIImage+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 5001FB0368EBF2A747818440DECED450 /* UIImage+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EDA2142918119453AA5AF33FEE97AF10 /* UIView+LookinServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 59960369C076AA638F6C95A6A375A87B /* UIView+LookinServer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EE55CED9E208D6E6C31B353DF04EB773 /* NSArray+Lookin.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C029176A50582511C3406B2CC75915D /* NSArray+Lookin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EEB6603C0AB99C0A8D3B453516393A9F /* NSObject+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 99EE5A31D9158BDC0CDE8F5032FC0856 /* NSObject+LookinServer.m */; };
+		F00D6B41220E3223211F4A4DF728B9D1 /* UITextView+LookinServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 24D9F05AF3FBB18B23FF2CCBF805EA59 /* UITextView+LookinServer.m */; };
+		F1B53B206190754C6FC9C460AA27B68D /* LKS_HierarchyDisplayItemsMaker.h in Headers */ = {isa = PBXBuildFile; fileRef = 297722B4F5EDCF932CD6704160391CCE /* LKS_HierarchyDisplayItemsMaker.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F351167A4D4AE8854BEC6E62B39A22E7 /* LookinAutoLayoutConstraint.h in Headers */ = {isa = PBXBuildFile; fileRef = 6E85240D9DFC40139D3AECB4B69E4A63 /* LookinAutoLayoutConstraint.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F6115D265753FD446BA3C49CB566ECE4 /* LookinDisplayItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AAC0D0B1C5E75540F684F2A76D305C5 /* LookinDisplayItem.m */; };
+		F62679993BC727BD8070FE1C63ADAC1B /* LKS_HierarchyDetailsHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 31382976EEDA289B857FBEC8BA5B63B5 /* LKS_HierarchyDetailsHandler.m */; };
+		F99DD13138F100B0817A306719EB8CAF /* LKS_InbuiltAttrModificationHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 2906E9D26720E6AFBC027B0E4CFE6A7C /* LKS_InbuiltAttrModificationHandler.m */; };
+		FBA9C65B436FF4AC369F7308DE8543A0 /* NSObject+Lookin.m in Sources */ = {isa = PBXBuildFile; fileRef = 553509E243BF1309FA6EC5228F3C6382 /* NSObject+Lookin.m */; };
+		FEC77E62C2305FA69341B2AB7D844D7E /* LookinTuple.m in Sources */ = {isa = PBXBuildFile; fileRef = 45A7442E1A31ED7162E1B9FDB8C3E572 /* LookinTuple.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CFE92D7AEA77376FD47AA9C897B2CF09 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 638FEAAFC575BB76BC6AC055CDDA3506;
+			remoteInfo = LookinServer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000509247F1C7EE61DDC710681ACBDA9 /* LookinDisplayItem.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinDisplayItem.h; path = Src/Main/Shared/LookinDisplayItem.h; sourceTree = "<group>"; };
+		008D986149C4119B25BAC5054B1F56D1 /* Lookin_PTProtocol.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Lookin_PTProtocol.m; path = Src/Main/Shared/Peertalk/Lookin_PTProtocol.m; sourceTree = "<group>"; };
+		03CFC86B329F247B7B5691C4B65173B5 /* LKS_GestureTargetActionsSearcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_GestureTargetActionsSearcher.h; path = Src/Main/Server/Others/LKS_GestureTargetActionsSearcher.h; sourceTree = "<group>"; };
+		05CF883A40BDCAD66587EA8DA8710E62 /* LKS_HierarchyDetailsHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_HierarchyDetailsHandler.h; path = Src/Main/Server/Connection/RequestHandler/LKS_HierarchyDetailsHandler.h; sourceTree = "<group>"; };
+		0F57C4961FD5165A297E1606DEE326C3 /* LookinEventHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinEventHandler.h; path = Src/Main/Shared/LookinEventHandler.h; sourceTree = "<group>"; };
+		10DC790F5E05399F7FBA7227839D46EB /* LookinHierarchyFile.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinHierarchyFile.m; path = Src/Main/Shared/LookinHierarchyFile.m; sourceTree = "<group>"; };
+		11A438B810E45862B5649637A148D04F /* Pods-YueYue-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-YueYue-dummy.m"; sourceTree = "<group>"; };
+		143783744D0A88CA22369DB088B36A2F /* CALayer+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CALayer+Lookin.h"; path = "Src/Main/Shared/Category/CALayer+Lookin.h"; sourceTree = "<group>"; };
+		146480728A4477035413F6647107B15D /* LookinDashboardBlueprint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinDashboardBlueprint.h; path = Src/Main/Shared/LookinDashboardBlueprint.h; sourceTree = "<group>"; };
+		160831454495CEA6BC146AFC8A988A64 /* LKS_Helper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_Helper.h; path = Src/Main/Server/Others/LKS_Helper.h; sourceTree = "<group>"; };
+		1A2EC4E06C80DDC1FDFE71ADD01433CC /* LKS_ObjectRegistry.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_ObjectRegistry.h; path = Src/Main/Server/Others/LKS_ObjectRegistry.h; sourceTree = "<group>"; };
+		1A97811B9CD060878D4DC8EFF189E2EC /* LookinObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinObject.m; path = Src/Main/Shared/LookinObject.m; sourceTree = "<group>"; };
+		1F1097F214A28195609AF5DAE4A44E11 /* NSSet+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSSet+Lookin.h"; path = "Src/Main/Shared/Category/NSSet+Lookin.h"; sourceTree = "<group>"; };
+		1FB5791EA6B5CF51F12882729E743957 /* LookinServer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = LookinServer.release.xcconfig; sourceTree = "<group>"; };
+		217DB67D9FF97E54DACEF898A3D9A555 /* LookinCustomAttrModification.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinCustomAttrModification.m; path = Src/Main/Shared/LookinCustomAttrModification.m; sourceTree = "<group>"; };
+		24D9F05AF3FBB18B23FF2CCBF805EA59 /* UITextView+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITextView+LookinServer.m"; path = "Src/Main/Server/Category/UITextView+LookinServer.m"; sourceTree = "<group>"; };
+		25664483ABF4DC8EC03E7472AA04333B /* LookinServer */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = LookinServer; path = libLookinServer.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		25EA593B9F9FD0B335AB33CDDA5C9EC9 /* UITextField+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITextField+LookinServer.m"; path = "Src/Main/Server/Category/UITextField+LookinServer.m"; sourceTree = "<group>"; };
+		260ACED4E0CAF1D78B002EC3FC21DDB4 /* UIColor+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIColor+LookinServer.m"; path = "Src/Main/Server/Category/UIColor+LookinServer.m"; sourceTree = "<group>"; };
+		281D790A2F76AE8ACEB19674BBE3865A /* LookinIvarTrace.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinIvarTrace.h; path = Src/Base/LookinIvarTrace.h; sourceTree = "<group>"; };
+		283CA7D8C4FC364829AF60706F1949E3 /* LookinServer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = LookinServer.debug.xcconfig; sourceTree = "<group>"; };
+		2906E9D26720E6AFBC027B0E4CFE6A7C /* LKS_InbuiltAttrModificationHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_InbuiltAttrModificationHandler.m; path = Src/Main/Server/Connection/RequestHandler/LKS_InbuiltAttrModificationHandler.m; sourceTree = "<group>"; };
+		297722B4F5EDCF932CD6704160391CCE /* LKS_HierarchyDisplayItemsMaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_HierarchyDisplayItemsMaker.h; path = Src/Main/Server/Others/LKS_HierarchyDisplayItemsMaker.h; sourceTree = "<group>"; };
+		29FD18D6CB4E3E27323A30EC53702BF9 /* LookinCustomDisplayItemInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinCustomDisplayItemInfo.m; path = Src/Main/Shared/LookinCustomDisplayItemInfo.m; sourceTree = "<group>"; };
+		2BB781136096B5886F1974165F11E129 /* LookinAttributesSection.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAttributesSection.m; path = Src/Main/Shared/LookinAttributesSection.m; sourceTree = "<group>"; };
+		2BE9FD80A6B143158991C0CAC9E5FB77 /* LookinAttributeModification.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAttributeModification.m; path = Src/Main/Shared/LookinAttributeModification.m; sourceTree = "<group>"; };
+		2CBD37285B64AAF36173CF8E0EF69EF7 /* UITextField+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITextField+LookinServer.h"; path = "Src/Main/Server/Category/UITextField+LookinServer.h"; sourceTree = "<group>"; };
+		2E07210884C73F253F17A956236A9983 /* LookinCodingValueType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinCodingValueType.h; path = Src/Main/Shared/LookinCodingValueType.h; sourceTree = "<group>"; };
+		2E88E7B94E86C1281EA2BF374223E5B5 /* Color+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "Color+Lookin.m"; path = "Src/Main/Shared/Category/Color+Lookin.m"; sourceTree = "<group>"; };
+		31382976EEDA289B857FBEC8BA5B63B5 /* LKS_HierarchyDetailsHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_HierarchyDetailsHandler.m; path = Src/Main/Server/Connection/RequestHandler/LKS_HierarchyDetailsHandler.m; sourceTree = "<group>"; };
+		3391887799EBE217C55CD1487F3EE9A2 /* UIImageView+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+LookinServer.h"; path = "Src/Main/Server/Category/UIImageView+LookinServer.h"; sourceTree = "<group>"; };
+		35466DB2371AA1D415C36AEDFCE46A49 /* NSObject+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+Lookin.h"; path = "Src/Main/Shared/Category/NSObject+Lookin.h"; sourceTree = "<group>"; };
+		3607F5539707605EABB5E6CD26110B6B /* LookinStaticAsyncUpdateTask.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinStaticAsyncUpdateTask.m; path = Src/Main/Shared/LookinStaticAsyncUpdateTask.m; sourceTree = "<group>"; };
+		3983D2DDF3837667B5DA80E13D9A286A /* Lookin_PTProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Lookin_PTProtocol.h; path = Src/Main/Shared/Peertalk/Lookin_PTProtocol.h; sourceTree = "<group>"; };
+		3D0BD046481B2DD2C7311B0E2FF43AEE /* CALayer+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CALayer+LookinServer.m"; path = "Src/Main/Server/Category/CALayer+LookinServer.m"; sourceTree = "<group>"; };
+		432ABC0EDE5F3DF22663FBCDC1721B73 /* UILabel+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UILabel+LookinServer.h"; path = "Src/Main/Server/Category/UILabel+LookinServer.h"; sourceTree = "<group>"; };
+		43FD2C67F5F647B2D2C94752BC111E76 /* UITableView+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UITableView+LookinServer.m"; path = "Src/Main/Server/Category/UITableView+LookinServer.m"; sourceTree = "<group>"; };
+		44DB61F8DFE67D6091CAAD50316CDD8A /* LookinAttribute.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAttribute.m; path = Src/Main/Shared/LookinAttribute.m; sourceTree = "<group>"; };
+		457DE268F9AAB4539C324295542BC4EF /* LookinHierarchyInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinHierarchyInfo.m; path = Src/Main/Shared/LookinHierarchyInfo.m; sourceTree = "<group>"; };
+		45A7442E1A31ED7162E1B9FDB8C3E572 /* LookinTuple.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinTuple.m; path = Src/Main/Shared/LookinTuple.m; sourceTree = "<group>"; };
+		45AB5DD72737DF6CE90EB2EC45F144E3 /* UIColor+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+LookinServer.h"; path = "Src/Main/Server/Category/UIColor+LookinServer.h"; sourceTree = "<group>"; };
+		45E08855236895600D751216B9779577 /* LKS_CustomAttrModificationHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_CustomAttrModificationHandler.h; path = Src/Main/Server/Connection/RequestHandler/LKS_CustomAttrModificationHandler.h; sourceTree = "<group>"; };
+		48D923E819FEE0AC279CA4428148CD6A /* Lookin_PTChannel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Lookin_PTChannel.h; path = Src/Main/Shared/Peertalk/Lookin_PTChannel.h; sourceTree = "<group>"; };
+		494F3F2786F18CE427E595C383BC17CB /* LookinDisplayItemDetail.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinDisplayItemDetail.m; path = Src/Main/Shared/LookinDisplayItemDetail.m; sourceTree = "<group>"; };
+		4B47BBC20E4217C2043B6B81FCFB565B /* UILabel+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UILabel+LookinServer.m"; path = "Src/Main/Server/Category/UILabel+LookinServer.m"; sourceTree = "<group>"; };
+		4EC6E1F814E420027A32F46E4BECFE18 /* UITableView+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITableView+LookinServer.h"; path = "Src/Main/Server/Category/UITableView+LookinServer.h"; sourceTree = "<group>"; };
+		5001FB0368EBF2A747818440DECED450 /* UIImage+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+LookinServer.h"; path = "Src/Main/Server/Category/UIImage+LookinServer.h"; sourceTree = "<group>"; };
+		529376BEB3B177AC041A3A803AFDD2C9 /* LKS_CustomAttrSetterManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_CustomAttrSetterManager.m; path = Src/Main/Server/Others/LKS_CustomAttrSetterManager.m; sourceTree = "<group>"; };
+		553509E243BF1309FA6EC5228F3C6382 /* NSObject+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+Lookin.m"; path = "Src/Main/Shared/Category/NSObject+Lookin.m"; sourceTree = "<group>"; };
+		560BAD82A207B073574F79EE3E2D09CC /* LookinServer-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "LookinServer-umbrella.h"; sourceTree = "<group>"; };
+		59960369C076AA638F6C95A6A375A87B /* UIView+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+LookinServer.h"; path = "Src/Main/Server/Category/UIView+LookinServer.h"; sourceTree = "<group>"; };
+		5A4A2F137B91B38FAAC605B3AD453AAB /* LookinTuple.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinTuple.h; path = Src/Main/Shared/LookinTuple.h; sourceTree = "<group>"; };
+		5AAC0D0B1C5E75540F684F2A76D305C5 /* LookinDisplayItem.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinDisplayItem.m; path = Src/Main/Shared/LookinDisplayItem.m; sourceTree = "<group>"; };
+		5EA66A3A3D0D07DC8D7DD3CBC50E7441 /* LookinCustomDisplayItemInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinCustomDisplayItemInfo.h; path = Src/Main/Shared/LookinCustomDisplayItemInfo.h; sourceTree = "<group>"; };
+		5F4B57253BED74D0F5B429C132254170 /* LKS_CustomAttrSetterManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_CustomAttrSetterManager.h; path = Src/Main/Server/Others/LKS_CustomAttrSetterManager.h; sourceTree = "<group>"; };
+		603F87AA9F12BBC94A60C9F12746D257 /* LookinObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinObject.h; path = Src/Main/Shared/LookinObject.h; sourceTree = "<group>"; };
+		61A503A11EFA9AAD9AA4FB286799FBAC /* Lookin_PTUSBHub.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Lookin_PTUSBHub.m; path = Src/Main/Shared/Peertalk/Lookin_PTUSBHub.m; sourceTree = "<group>"; };
+		623585984008AE2DDD8E56C8D7AC19C3 /* Peertalk.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Peertalk.h; path = Src/Main/Shared/Peertalk/Peertalk.h; sourceTree = "<group>"; };
+		628C579BC225F1D5431CEABFF3A9DEBD /* LKSConfigManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKSConfigManager.h; path = Src/Main/Server/Others/LKSConfigManager.h; sourceTree = "<group>"; };
+		6405AAC2699F52AEF9BBA1F62FB08AFE /* UIBlurEffect+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIBlurEffect+LookinServer.h"; path = "Src/Main/Server/Category/UIBlurEffect+LookinServer.h"; sourceTree = "<group>"; };
+		66FB5B5B7955BA949072B8A44D8776FD /* LookinAppInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAppInfo.m; path = Src/Main/Shared/LookinAppInfo.m; sourceTree = "<group>"; };
+		684412E1C0E14D7952267D2E1DFCBB69 /* LookinServer.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = LookinServer.modulemap; sourceTree = "<group>"; };
+		6C029176A50582511C3406B2CC75915D /* NSArray+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSArray+Lookin.h"; path = "Src/Main/Shared/Category/NSArray+Lookin.h"; sourceTree = "<group>"; };
+		6D771D4D94D26EA1762016443A434566 /* LKS_ConnectionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_ConnectionManager.m; path = Src/Main/Server/Connection/LKS_ConnectionManager.m; sourceTree = "<group>"; };
+		6E85240D9DFC40139D3AECB4B69E4A63 /* LookinAutoLayoutConstraint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAutoLayoutConstraint.h; path = Src/Main/Shared/LookinAutoLayoutConstraint.h; sourceTree = "<group>"; };
+		6EDA4B0E66D991021061698CF90B7EDE /* Pods-YueYue-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YueYue-acknowledgements.plist"; sourceTree = "<group>"; };
+		6F786DAA037BE5F381DDB6B04C21BACE /* LookinDisplayItemDetail.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinDisplayItemDetail.h; path = Src/Main/Shared/LookinDisplayItemDetail.h; sourceTree = "<group>"; };
+		7077CDA4F2C56F4B6A56E748563E6261 /* LKS_ExportManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_ExportManager.h; path = Src/Main/Server/Others/LKS_ExportManager.h; sourceTree = "<group>"; };
+		733A49574E8314421C1246B77B741A63 /* LookinEventHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinEventHandler.m; path = Src/Main/Shared/LookinEventHandler.m; sourceTree = "<group>"; };
+		73833ADEEC0139F70DF6ABBA569F9559 /* LookinIvarTrace.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinIvarTrace.m; path = Src/Base/LookinIvarTrace.m; sourceTree = "<group>"; };
+		73B47D9B710691A871D6BF8622C5BE24 /* LookinAttrIdentifiers.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttrIdentifiers.h; path = Src/Main/Shared/LookinAttrIdentifiers.h; sourceTree = "<group>"; };
+		74456FAB6BD0C685AB38A41F1616E2FF /* LKS_ConnectionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_ConnectionManager.h; path = Src/Main/Server/Connection/LKS_ConnectionManager.h; sourceTree = "<group>"; };
+		763F08D7BC963B1E713DB0C4C569E9D8 /* UIView+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+LookinServer.m"; path = "Src/Main/Server/Category/UIView+LookinServer.m"; sourceTree = "<group>"; };
+		7658CC8912E0A3B9FE204EB44E09732A /* LKS_Helper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_Helper.m; path = Src/Main/Server/Others/LKS_Helper.m; sourceTree = "<group>"; };
+		7BF3A8BD979E681A49D681551AED7D4F /* UIImageView+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+LookinServer.m"; path = "Src/Main/Server/Category/UIImageView+LookinServer.m"; sourceTree = "<group>"; };
+		807706B2847146DECD01AB5D581C40A1 /* CALayer+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CALayer+Lookin.m"; path = "Src/Main/Shared/Category/CALayer+Lookin.m"; sourceTree = "<group>"; };
+		81594E76AEBDF8BFABAA996731C93187 /* LookinAttrType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttrType.h; path = Src/Main/Shared/LookinAttrType.h; sourceTree = "<group>"; };
+		82DD4BF6A8CB31A4F22108928282910B /* LKS_AttrModificationPatchHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_AttrModificationPatchHandler.h; path = Src/Main/Server/Connection/RequestHandler/LKS_AttrModificationPatchHandler.h; sourceTree = "<group>"; };
+		8477A8E4DA96C21CDE2C2D0527E0A771 /* LookinConnectionAttachment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinConnectionAttachment.h; path = Src/Main/Shared/LookinConnectionAttachment.h; sourceTree = "<group>"; };
+		852921D35BCB02C6689FED948D17835A /* LookinAttributesSection.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttributesSection.h; path = Src/Main/Shared/LookinAttributesSection.h; sourceTree = "<group>"; };
+		86EC4EF2F98A449F08B31FF606710568 /* LookinCustomAttrModification.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinCustomAttrModification.h; path = Src/Main/Shared/LookinCustomAttrModification.h; sourceTree = "<group>"; };
+		8D9903A1BB53577A86A973DFEA01540A /* LookinHierarchyInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinHierarchyInfo.h; path = Src/Main/Shared/LookinHierarchyInfo.h; sourceTree = "<group>"; };
+		8E94344B248239B771DE648B579B47A1 /* LKS_TraceManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_TraceManager.h; path = Src/Main/Server/Others/LKS_TraceManager.h; sourceTree = "<group>"; };
+		8F4B2C7F3D4BA8F78A1BEEF1BB114216 /* Pods-YueYue.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YueYue.release.xcconfig"; sourceTree = "<group>"; };
+		8FD9BDF5E3E760BCE387C9EBB03DC038 /* LKS_SwiftTraceManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LKS_SwiftTraceManager.swift; path = Src/Swift/LKS_SwiftTraceManager.swift; sourceTree = "<group>"; };
+		90EFCEC47CA27C63851C614E3E528254 /* LookinWeakContainer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinWeakContainer.m; path = Src/Main/Shared/LookinWeakContainer.m; sourceTree = "<group>"; };
+		91C693A771CFDFDCACDD301BDC00096A /* Pods-YueYue */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-YueYue"; path = "libPods-YueYue.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9298806BDBDFDDB69E33460F53980642 /* LookinWeakContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinWeakContainer.h; path = Src/Main/Shared/LookinWeakContainer.h; sourceTree = "<group>"; };
+		93042781A262316459FBB1FE3A385AF8 /* CALayer+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CALayer+LookinServer.h"; path = "Src/Main/Server/Category/CALayer+LookinServer.h"; sourceTree = "<group>"; };
+		936481D4D3B40471B897C6B3FF5D12A9 /* LKS_GestureTargetActionsSearcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_GestureTargetActionsSearcher.m; path = Src/Main/Server/Others/LKS_GestureTargetActionsSearcher.m; sourceTree = "<group>"; };
+		944FC8DB67D6380BC4940A3BB25FC8D3 /* LKS_TraceManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_TraceManager.m; path = Src/Main/Server/Others/LKS_TraceManager.m; sourceTree = "<group>"; };
+		9472C75B0D51B98BAD310CC43B01F0DB /* UIImage+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+LookinServer.m"; path = "Src/Main/Server/Category/UIImage+LookinServer.m"; sourceTree = "<group>"; };
+		958E3853796991FC5F15B34B06CFC4DE /* Lookin_PTPrivate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Lookin_PTPrivate.h; path = Src/Main/Shared/Peertalk/Lookin_PTPrivate.h; sourceTree = "<group>"; };
+		99EE5A31D9158BDC0CDE8F5032FC0856 /* NSObject+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+LookinServer.m"; path = "Src/Main/Server/Category/NSObject+LookinServer.m"; sourceTree = "<group>"; };
+		9AACBB85212E3214A6047A92D5BE661C /* LKS_ObjectRegistry.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_ObjectRegistry.m; path = Src/Main/Server/Others/LKS_ObjectRegistry.m; sourceTree = "<group>"; };
+		9C8D708E208FDB22026D334067507AF5 /* LKS_RequestHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_RequestHandler.h; path = Src/Main/Server/Connection/LKS_RequestHandler.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DB8E1B266C7E3B8D27D531953361358 /* NSObject+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+LookinServer.h"; path = "Src/Main/Server/Category/NSObject+LookinServer.h"; sourceTree = "<group>"; };
+		9F69323C7C80368D5C7A8297D803C03E /* Pods-YueYue.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YueYue.debug.xcconfig"; sourceTree = "<group>"; };
+		9FBA8FED246190BAB25F3E23759353AC /* UIViewController+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+LookinServer.m"; path = "Src/Main/Server/Category/UIViewController+LookinServer.m"; sourceTree = "<group>"; };
+		A16A29D5EA6BDD0660B3BAB56F522705 /* LookinServerDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinServerDefines.h; path = Src/Main/Server/Others/LookinServerDefines.h; sourceTree = "<group>"; };
+		A39B87825ED80C3E4A86EFC8AD8EDBFA /* LKS_EventHandlerMaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_EventHandlerMaker.m; path = Src/Main/Server/Others/LKS_EventHandlerMaker.m; sourceTree = "<group>"; };
+		A5D778BAFC390B458FBE8C2652C9CA08 /* LookinHierarchyFile.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinHierarchyFile.h; path = Src/Main/Shared/LookinHierarchyFile.h; sourceTree = "<group>"; };
+		A6BB372E78D3A10077916F5BB5965852 /* LookinAttributeModification.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttributeModification.h; path = Src/Main/Shared/LookinAttributeModification.h; sourceTree = "<group>"; };
+		A6F19D02F1572B7DB3E38E4A330A6D1F /* Pods-YueYue.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-YueYue.modulemap"; sourceTree = "<group>"; };
+		AC6498864CD397F07A69C0D9BB217A6D /* LKS_EventHandlerMaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_EventHandlerMaker.h; path = Src/Main/Server/Others/LKS_EventHandlerMaker.h; sourceTree = "<group>"; };
+		AE296961920E497295A640A811BF6D03 /* LKS_MultiplatformAdapter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_MultiplatformAdapter.h; path = Src/Main/Server/Others/LKS_MultiplatformAdapter.h; sourceTree = "<group>"; };
+		B0BB31DCE7CBCC1FC0FA868E9B81C622 /* Color+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "Color+Lookin.h"; path = "Src/Main/Shared/Category/Color+Lookin.h"; sourceTree = "<group>"; };
+		B1723FE6CD7982E4F775C570E5700D22 /* NSString+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+Lookin.m"; path = "Src/Main/Shared/Category/NSString+Lookin.m"; sourceTree = "<group>"; };
+		B20A0D621CF7E7C1EF6246BBBA8B8460 /* LKS_RequestHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_RequestHandler.m; path = Src/Main/Server/Connection/LKS_RequestHandler.m; sourceTree = "<group>"; };
+		B2B356BD6B03921A225F98E406AAF6E0 /* LKS_AttrGroupsMaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_AttrGroupsMaker.m; path = Src/Main/Server/Others/LKS_AttrGroupsMaker.m; sourceTree = "<group>"; };
+		B35C40900CD09A3094F453828F90D7AE /* LKS_CustomAttrModificationHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_CustomAttrModificationHandler.m; path = Src/Main/Server/Connection/RequestHandler/LKS_CustomAttrModificationHandler.m; sourceTree = "<group>"; };
+		BA8468851106BDD357F07CFC5AC567C5 /* NSString+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+Lookin.h"; path = "Src/Main/Shared/Category/NSString+Lookin.h"; sourceTree = "<group>"; };
+		BBB7EF196E66E7A2A1547542FE348F8C /* LKSConfigManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKSConfigManager.m; path = Src/Main/Server/Others/LKSConfigManager.m; sourceTree = "<group>"; };
+		BBEF2DDBD12CA14EEF977185AABAF862 /* LookinConnectionAttachment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinConnectionAttachment.m; path = Src/Main/Shared/LookinConnectionAttachment.m; sourceTree = "<group>"; };
+		BCEDDF782FD84C882884FCF6B3205314 /* LookinDashboardBlueprint.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinDashboardBlueprint.m; path = Src/Main/Shared/LookinDashboardBlueprint.m; sourceTree = "<group>"; };
+		BE38B64F5668C1DB950FBC5C2BF7381F /* LookinAppInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAppInfo.h; path = Src/Main/Shared/LookinAppInfo.h; sourceTree = "<group>"; };
+		C02B1FD7E7F385A66D9D45207823ED58 /* LookinStaticAsyncUpdateTask.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinStaticAsyncUpdateTask.h; path = Src/Main/Shared/LookinStaticAsyncUpdateTask.h; sourceTree = "<group>"; };
+		C2A1D3A57FC56E729C3F901AF77D6612 /* LKS_AttrGroupsMaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_AttrGroupsMaker.h; path = Src/Main/Server/Others/LKS_AttrGroupsMaker.h; sourceTree = "<group>"; };
+		C56B21682EFC81548E96F5707866A316 /* UIVisualEffectView+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIVisualEffectView+LookinServer.m"; path = "Src/Main/Server/Category/UIVisualEffectView+LookinServer.m"; sourceTree = "<group>"; };
+		C9D2D95FFD4EA8E5FD56BBF9B2FD40D8 /* Lookin_PTChannel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Lookin_PTChannel.m; path = Src/Main/Shared/Peertalk/Lookin_PTChannel.m; sourceTree = "<group>"; };
+		CAEACA55FDC63E35155590B517D2807B /* UIViewController+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+LookinServer.h"; path = "Src/Main/Server/Category/UIViewController+LookinServer.h"; sourceTree = "<group>"; };
+		CD0145B35CFE0E18F798299D4CE99058 /* LKS_InbuiltAttrModificationHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_InbuiltAttrModificationHandler.h; path = Src/Main/Server/Connection/RequestHandler/LKS_InbuiltAttrModificationHandler.h; sourceTree = "<group>"; };
+		CD89AEB9FF95E398BD35DE24C821E2D0 /* LKS_CustomDisplayItemsMaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_CustomDisplayItemsMaker.h; path = Src/Main/Server/Others/LKS_CustomDisplayItemsMaker.h; sourceTree = "<group>"; };
+		D0FEDF956D27C9C792BFAB49AC5A891C /* NSArray+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSArray+Lookin.m"; path = "Src/Main/Shared/Category/NSArray+Lookin.m"; sourceTree = "<group>"; };
+		D2A4D8384E14ACD2C2C3CB312F03089D /* LKS_ExportManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_ExportManager.m; path = Src/Main/Server/Others/LKS_ExportManager.m; sourceTree = "<group>"; };
+		D57E2300BA8FE0FEC12B42FA3FE66BEA /* LookinServer-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "LookinServer-prefix.pch"; sourceTree = "<group>"; };
+		D782D579EC0A1D9F0E64464E25C22EC1 /* LookinAttributesGroup.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttributesGroup.h; path = Src/Main/Shared/LookinAttributesGroup.h; sourceTree = "<group>"; };
+		D7BE78D936A2DAFE3F1BAB8CF91A3A23 /* LookinAttrIdentifiers.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAttrIdentifiers.m; path = Src/Main/Shared/LookinAttrIdentifiers.m; sourceTree = "<group>"; };
+		DA31486CF794B0412D24118536FF062D /* Lookin_PTUSBHub.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Lookin_PTUSBHub.h; path = Src/Main/Shared/Peertalk/Lookin_PTUSBHub.h; sourceTree = "<group>"; };
+		DAB60DD1B3EC265B4AB53A615E7A0CB2 /* LookinDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinDefines.h; path = Src/Main/Shared/LookinDefines.h; sourceTree = "<group>"; };
+		DB3CE6235CA8F6CA57234066BEBE43C8 /* UIBlurEffect+LookinServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIBlurEffect+LookinServer.m"; path = "Src/Main/Server/Category/UIBlurEffect+LookinServer.m"; sourceTree = "<group>"; };
+		DCBD0095100C361B2F90B600582451FF /* LKS_AttrModificationPatchHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_AttrModificationPatchHandler.m; path = Src/Main/Server/Connection/RequestHandler/LKS_AttrModificationPatchHandler.m; sourceTree = "<group>"; };
+		DDF7E18C24DE2ABB186FB96B2ADAC305 /* LookinAutoLayoutConstraint.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAutoLayoutConstraint.m; path = Src/Main/Shared/LookinAutoLayoutConstraint.m; sourceTree = "<group>"; };
+		DF2CB93C42BF103A42317BD1F82B1601 /* UIVisualEffectView+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIVisualEffectView+LookinServer.h"; path = "Src/Main/Server/Category/UIVisualEffectView+LookinServer.h"; sourceTree = "<group>"; };
+		DFAA2D54D1AF83D38DA10616C0F59756 /* LookinConnectionResponseAttachment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinConnectionResponseAttachment.m; path = Src/Main/Shared/LookinConnectionResponseAttachment.m; sourceTree = "<group>"; };
+		E1232BEF334EBF37AF5C9B101CDAB847 /* LKS_CustomAttrGroupsMaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_CustomAttrGroupsMaker.m; path = Src/Main/Server/Others/LKS_CustomAttrGroupsMaker.m; sourceTree = "<group>"; };
+		E18A4E32CF9D31ED99644ECDFFC2C751 /* LookinAttributesGroup.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LookinAttributesGroup.m; path = Src/Main/Shared/LookinAttributesGroup.m; sourceTree = "<group>"; };
+		E19D3BA998D6B6CBD6316C23C735428D /* LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinServer.h; path = Src/Main/Server/LookinServer.h; sourceTree = "<group>"; };
+		E1EE243C9DA6421CEF3861F97B50901A /* UITextView+LookinServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UITextView+LookinServer.h"; path = "Src/Main/Server/Category/UITextView+LookinServer.h"; sourceTree = "<group>"; };
+		E761AB9EC1B4F54AF3A4792A4939A440 /* LookinAttribute.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinAttribute.h; path = Src/Main/Shared/LookinAttribute.h; sourceTree = "<group>"; };
+		E779F339B0C95D1B0A567EDFBED8A812 /* Pods-YueYue-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-YueYue-umbrella.h"; sourceTree = "<group>"; };
+		E92F5C358383B802F1F70CD33FCD52B5 /* LKS_HierarchyDisplayItemsMaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_HierarchyDisplayItemsMaker.m; path = Src/Main/Server/Others/LKS_HierarchyDisplayItemsMaker.m; sourceTree = "<group>"; };
+		EAF4AC37A22166E0BE7BBD4689425340 /* LKS_CustomDisplayItemsMaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_CustomDisplayItemsMaker.m; path = Src/Main/Server/Others/LKS_CustomDisplayItemsMaker.m; sourceTree = "<group>"; };
+		EFF07F5761D19BC32597E5FADAB8DB31 /* LookinConnectionResponseAttachment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LookinConnectionResponseAttachment.h; path = Src/Main/Shared/LookinConnectionResponseAttachment.h; sourceTree = "<group>"; };
+		F046BAB3FA1242720A65DA69C68CAD7C /* Pods-YueYue-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-YueYue-acknowledgements.markdown"; sourceTree = "<group>"; };
+		F061113A0E5ADF002B712A71CDEC1258 /* LKS_MultiplatformAdapter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LKS_MultiplatformAdapter.m; path = Src/Main/Server/Others/LKS_MultiplatformAdapter.m; sourceTree = "<group>"; };
+		F50508D59037F3B0F92D541F73900AF3 /* Image+Lookin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "Image+Lookin.h"; path = "Src/Main/Shared/Category/Image+Lookin.h"; sourceTree = "<group>"; };
+		F68BA2C0E2C95021E7B487CAC455BB01 /* LookinServer-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "LookinServer-dummy.m"; sourceTree = "<group>"; };
+		F6CEA7793D226E12A3B02483ADABAA20 /* NSSet+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSSet+Lookin.m"; path = "Src/Main/Shared/Category/NSSet+Lookin.m"; sourceTree = "<group>"; };
+		FE0C1788907097D85BD70679DBAC3192 /* Image+Lookin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "Image+Lookin.m"; path = "Src/Main/Shared/Category/Image+Lookin.m"; sourceTree = "<group>"; };
+		FED9FF99E35267C1E576A6713DB5DA35 /* LKS_CustomAttrGroupsMaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LKS_CustomAttrGroupsMaker.h; path = Src/Main/Server/Others/LKS_CustomAttrGroupsMaker.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A06D42AF9EF5E01F538EED62E42DA6A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95E2ED8AAFABBEACB17E3C7E8722E18B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		510533CB702B33BCA7BAA57639165D95 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5A839EC03EB473EC5A40666E8F8ACD9C /* LookinServer */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		51128A54FD681521F481456F76FA30B3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				25664483ABF4DC8EC03E7472AA04333B /* LookinServer */,
+				91C693A771CFDFDCACDD301BDC00096A /* Pods-YueYue */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A839EC03EB473EC5A40666E8F8ACD9C /* LookinServer */ = {
+			isa = PBXGroup;
+			children = (
+				AA33B072A69D1844A8DA1452DA7E0C70 /* Core */,
+				7506F67CED1529A65A832F0BBB682045 /* Support Files */,
+				A5CD655E090F32CF8947577237640D40 /* Swift */,
+			);
+			name = LookinServer;
+			path = LookinServer;
+			sourceTree = "<group>";
+		};
+		7506F67CED1529A65A832F0BBB682045 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				684412E1C0E14D7952267D2E1DFCBB69 /* LookinServer.modulemap */,
+				F68BA2C0E2C95021E7B487CAC455BB01 /* LookinServer-dummy.m */,
+				D57E2300BA8FE0FEC12B42FA3FE66BEA /* LookinServer-prefix.pch */,
+				560BAD82A207B073574F79EE3E2D09CC /* LookinServer-umbrella.h */,
+				283CA7D8C4FC364829AF60706F1949E3 /* LookinServer.debug.xcconfig */,
+				1FB5791EA6B5CF51F12882729E743957 /* LookinServer.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/LookinServer";
+			sourceTree = "<group>";
+		};
+		7DC2D98E957653865E3FDFA2D226697A /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				ACDE5D135B31443C0ACAE53F5BC35236 /* Pods-YueYue */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		A5CD655E090F32CF8947577237640D40 /* Swift */ = {
+			isa = PBXGroup;
+			children = (
+				8FD9BDF5E3E760BCE387C9EBB03DC038 /* LKS_SwiftTraceManager.swift */,
+			);
+			name = Swift;
+			sourceTree = "<group>";
+		};
+		AA33B072A69D1844A8DA1452DA7E0C70 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				143783744D0A88CA22369DB088B36A2F /* CALayer+Lookin.h */,
+				807706B2847146DECD01AB5D581C40A1 /* CALayer+Lookin.m */,
+				93042781A262316459FBB1FE3A385AF8 /* CALayer+LookinServer.h */,
+				3D0BD046481B2DD2C7311B0E2FF43AEE /* CALayer+LookinServer.m */,
+				B0BB31DCE7CBCC1FC0FA868E9B81C622 /* Color+Lookin.h */,
+				2E88E7B94E86C1281EA2BF374223E5B5 /* Color+Lookin.m */,
+				F50508D59037F3B0F92D541F73900AF3 /* Image+Lookin.h */,
+				FE0C1788907097D85BD70679DBAC3192 /* Image+Lookin.m */,
+				C2A1D3A57FC56E729C3F901AF77D6612 /* LKS_AttrGroupsMaker.h */,
+				B2B356BD6B03921A225F98E406AAF6E0 /* LKS_AttrGroupsMaker.m */,
+				82DD4BF6A8CB31A4F22108928282910B /* LKS_AttrModificationPatchHandler.h */,
+				DCBD0095100C361B2F90B600582451FF /* LKS_AttrModificationPatchHandler.m */,
+				74456FAB6BD0C685AB38A41F1616E2FF /* LKS_ConnectionManager.h */,
+				6D771D4D94D26EA1762016443A434566 /* LKS_ConnectionManager.m */,
+				FED9FF99E35267C1E576A6713DB5DA35 /* LKS_CustomAttrGroupsMaker.h */,
+				E1232BEF334EBF37AF5C9B101CDAB847 /* LKS_CustomAttrGroupsMaker.m */,
+				45E08855236895600D751216B9779577 /* LKS_CustomAttrModificationHandler.h */,
+				B35C40900CD09A3094F453828F90D7AE /* LKS_CustomAttrModificationHandler.m */,
+				5F4B57253BED74D0F5B429C132254170 /* LKS_CustomAttrSetterManager.h */,
+				529376BEB3B177AC041A3A803AFDD2C9 /* LKS_CustomAttrSetterManager.m */,
+				CD89AEB9FF95E398BD35DE24C821E2D0 /* LKS_CustomDisplayItemsMaker.h */,
+				EAF4AC37A22166E0BE7BBD4689425340 /* LKS_CustomDisplayItemsMaker.m */,
+				AC6498864CD397F07A69C0D9BB217A6D /* LKS_EventHandlerMaker.h */,
+				A39B87825ED80C3E4A86EFC8AD8EDBFA /* LKS_EventHandlerMaker.m */,
+				7077CDA4F2C56F4B6A56E748563E6261 /* LKS_ExportManager.h */,
+				D2A4D8384E14ACD2C2C3CB312F03089D /* LKS_ExportManager.m */,
+				03CFC86B329F247B7B5691C4B65173B5 /* LKS_GestureTargetActionsSearcher.h */,
+				936481D4D3B40471B897C6B3FF5D12A9 /* LKS_GestureTargetActionsSearcher.m */,
+				160831454495CEA6BC146AFC8A988A64 /* LKS_Helper.h */,
+				7658CC8912E0A3B9FE204EB44E09732A /* LKS_Helper.m */,
+				05CF883A40BDCAD66587EA8DA8710E62 /* LKS_HierarchyDetailsHandler.h */,
+				31382976EEDA289B857FBEC8BA5B63B5 /* LKS_HierarchyDetailsHandler.m */,
+				297722B4F5EDCF932CD6704160391CCE /* LKS_HierarchyDisplayItemsMaker.h */,
+				E92F5C358383B802F1F70CD33FCD52B5 /* LKS_HierarchyDisplayItemsMaker.m */,
+				CD0145B35CFE0E18F798299D4CE99058 /* LKS_InbuiltAttrModificationHandler.h */,
+				2906E9D26720E6AFBC027B0E4CFE6A7C /* LKS_InbuiltAttrModificationHandler.m */,
+				AE296961920E497295A640A811BF6D03 /* LKS_MultiplatformAdapter.h */,
+				F061113A0E5ADF002B712A71CDEC1258 /* LKS_MultiplatformAdapter.m */,
+				1A2EC4E06C80DDC1FDFE71ADD01433CC /* LKS_ObjectRegistry.h */,
+				9AACBB85212E3214A6047A92D5BE661C /* LKS_ObjectRegistry.m */,
+				9C8D708E208FDB22026D334067507AF5 /* LKS_RequestHandler.h */,
+				B20A0D621CF7E7C1EF6246BBBA8B8460 /* LKS_RequestHandler.m */,
+				8E94344B248239B771DE648B579B47A1 /* LKS_TraceManager.h */,
+				944FC8DB67D6380BC4940A3BB25FC8D3 /* LKS_TraceManager.m */,
+				628C579BC225F1D5431CEABFF3A9DEBD /* LKSConfigManager.h */,
+				BBB7EF196E66E7A2A1547542FE348F8C /* LKSConfigManager.m */,
+				48D923E819FEE0AC279CA4428148CD6A /* Lookin_PTChannel.h */,
+				C9D2D95FFD4EA8E5FD56BBF9B2FD40D8 /* Lookin_PTChannel.m */,
+				958E3853796991FC5F15B34B06CFC4DE /* Lookin_PTPrivate.h */,
+				3983D2DDF3837667B5DA80E13D9A286A /* Lookin_PTProtocol.h */,
+				008D986149C4119B25BAC5054B1F56D1 /* Lookin_PTProtocol.m */,
+				DA31486CF794B0412D24118536FF062D /* Lookin_PTUSBHub.h */,
+				61A503A11EFA9AAD9AA4FB286799FBAC /* Lookin_PTUSBHub.m */,
+				BE38B64F5668C1DB950FBC5C2BF7381F /* LookinAppInfo.h */,
+				66FB5B5B7955BA949072B8A44D8776FD /* LookinAppInfo.m */,
+				E761AB9EC1B4F54AF3A4792A4939A440 /* LookinAttribute.h */,
+				44DB61F8DFE67D6091CAAD50316CDD8A /* LookinAttribute.m */,
+				A6BB372E78D3A10077916F5BB5965852 /* LookinAttributeModification.h */,
+				2BE9FD80A6B143158991C0CAC9E5FB77 /* LookinAttributeModification.m */,
+				D782D579EC0A1D9F0E64464E25C22EC1 /* LookinAttributesGroup.h */,
+				E18A4E32CF9D31ED99644ECDFFC2C751 /* LookinAttributesGroup.m */,
+				852921D35BCB02C6689FED948D17835A /* LookinAttributesSection.h */,
+				2BB781136096B5886F1974165F11E129 /* LookinAttributesSection.m */,
+				73B47D9B710691A871D6BF8622C5BE24 /* LookinAttrIdentifiers.h */,
+				D7BE78D936A2DAFE3F1BAB8CF91A3A23 /* LookinAttrIdentifiers.m */,
+				81594E76AEBDF8BFABAA996731C93187 /* LookinAttrType.h */,
+				6E85240D9DFC40139D3AECB4B69E4A63 /* LookinAutoLayoutConstraint.h */,
+				DDF7E18C24DE2ABB186FB96B2ADAC305 /* LookinAutoLayoutConstraint.m */,
+				2E07210884C73F253F17A956236A9983 /* LookinCodingValueType.h */,
+				8477A8E4DA96C21CDE2C2D0527E0A771 /* LookinConnectionAttachment.h */,
+				BBEF2DDBD12CA14EEF977185AABAF862 /* LookinConnectionAttachment.m */,
+				EFF07F5761D19BC32597E5FADAB8DB31 /* LookinConnectionResponseAttachment.h */,
+				DFAA2D54D1AF83D38DA10616C0F59756 /* LookinConnectionResponseAttachment.m */,
+				86EC4EF2F98A449F08B31FF606710568 /* LookinCustomAttrModification.h */,
+				217DB67D9FF97E54DACEF898A3D9A555 /* LookinCustomAttrModification.m */,
+				5EA66A3A3D0D07DC8D7DD3CBC50E7441 /* LookinCustomDisplayItemInfo.h */,
+				29FD18D6CB4E3E27323A30EC53702BF9 /* LookinCustomDisplayItemInfo.m */,
+				146480728A4477035413F6647107B15D /* LookinDashboardBlueprint.h */,
+				BCEDDF782FD84C882884FCF6B3205314 /* LookinDashboardBlueprint.m */,
+				DAB60DD1B3EC265B4AB53A615E7A0CB2 /* LookinDefines.h */,
+				000509247F1C7EE61DDC710681ACBDA9 /* LookinDisplayItem.h */,
+				5AAC0D0B1C5E75540F684F2A76D305C5 /* LookinDisplayItem.m */,
+				6F786DAA037BE5F381DDB6B04C21BACE /* LookinDisplayItemDetail.h */,
+				494F3F2786F18CE427E595C383BC17CB /* LookinDisplayItemDetail.m */,
+				0F57C4961FD5165A297E1606DEE326C3 /* LookinEventHandler.h */,
+				733A49574E8314421C1246B77B741A63 /* LookinEventHandler.m */,
+				A5D778BAFC390B458FBE8C2652C9CA08 /* LookinHierarchyFile.h */,
+				10DC790F5E05399F7FBA7227839D46EB /* LookinHierarchyFile.m */,
+				8D9903A1BB53577A86A973DFEA01540A /* LookinHierarchyInfo.h */,
+				457DE268F9AAB4539C324295542BC4EF /* LookinHierarchyInfo.m */,
+				281D790A2F76AE8ACEB19674BBE3865A /* LookinIvarTrace.h */,
+				73833ADEEC0139F70DF6ABBA569F9559 /* LookinIvarTrace.m */,
+				603F87AA9F12BBC94A60C9F12746D257 /* LookinObject.h */,
+				1A97811B9CD060878D4DC8EFF189E2EC /* LookinObject.m */,
+				E19D3BA998D6B6CBD6316C23C735428D /* LookinServer.h */,
+				A16A29D5EA6BDD0660B3BAB56F522705 /* LookinServerDefines.h */,
+				C02B1FD7E7F385A66D9D45207823ED58 /* LookinStaticAsyncUpdateTask.h */,
+				3607F5539707605EABB5E6CD26110B6B /* LookinStaticAsyncUpdateTask.m */,
+				5A4A2F137B91B38FAAC605B3AD453AAB /* LookinTuple.h */,
+				45A7442E1A31ED7162E1B9FDB8C3E572 /* LookinTuple.m */,
+				9298806BDBDFDDB69E33460F53980642 /* LookinWeakContainer.h */,
+				90EFCEC47CA27C63851C614E3E528254 /* LookinWeakContainer.m */,
+				6C029176A50582511C3406B2CC75915D /* NSArray+Lookin.h */,
+				D0FEDF956D27C9C792BFAB49AC5A891C /* NSArray+Lookin.m */,
+				35466DB2371AA1D415C36AEDFCE46A49 /* NSObject+Lookin.h */,
+				553509E243BF1309FA6EC5228F3C6382 /* NSObject+Lookin.m */,
+				9DB8E1B266C7E3B8D27D531953361358 /* NSObject+LookinServer.h */,
+				99EE5A31D9158BDC0CDE8F5032FC0856 /* NSObject+LookinServer.m */,
+				1F1097F214A28195609AF5DAE4A44E11 /* NSSet+Lookin.h */,
+				F6CEA7793D226E12A3B02483ADABAA20 /* NSSet+Lookin.m */,
+				BA8468851106BDD357F07CFC5AC567C5 /* NSString+Lookin.h */,
+				B1723FE6CD7982E4F775C570E5700D22 /* NSString+Lookin.m */,
+				623585984008AE2DDD8E56C8D7AC19C3 /* Peertalk.h */,
+				6405AAC2699F52AEF9BBA1F62FB08AFE /* UIBlurEffect+LookinServer.h */,
+				DB3CE6235CA8F6CA57234066BEBE43C8 /* UIBlurEffect+LookinServer.m */,
+				45AB5DD72737DF6CE90EB2EC45F144E3 /* UIColor+LookinServer.h */,
+				260ACED4E0CAF1D78B002EC3FC21DDB4 /* UIColor+LookinServer.m */,
+				5001FB0368EBF2A747818440DECED450 /* UIImage+LookinServer.h */,
+				9472C75B0D51B98BAD310CC43B01F0DB /* UIImage+LookinServer.m */,
+				3391887799EBE217C55CD1487F3EE9A2 /* UIImageView+LookinServer.h */,
+				7BF3A8BD979E681A49D681551AED7D4F /* UIImageView+LookinServer.m */,
+				432ABC0EDE5F3DF22663FBCDC1721B73 /* UILabel+LookinServer.h */,
+				4B47BBC20E4217C2043B6B81FCFB565B /* UILabel+LookinServer.m */,
+				4EC6E1F814E420027A32F46E4BECFE18 /* UITableView+LookinServer.h */,
+				43FD2C67F5F647B2D2C94752BC111E76 /* UITableView+LookinServer.m */,
+				2CBD37285B64AAF36173CF8E0EF69EF7 /* UITextField+LookinServer.h */,
+				25EA593B9F9FD0B335AB33CDDA5C9EC9 /* UITextField+LookinServer.m */,
+				E1EE243C9DA6421CEF3861F97B50901A /* UITextView+LookinServer.h */,
+				24D9F05AF3FBB18B23FF2CCBF805EA59 /* UITextView+LookinServer.m */,
+				59960369C076AA638F6C95A6A375A87B /* UIView+LookinServer.h */,
+				763F08D7BC963B1E713DB0C4C569E9D8 /* UIView+LookinServer.m */,
+				CAEACA55FDC63E35155590B517D2807B /* UIViewController+LookinServer.h */,
+				9FBA8FED246190BAB25F3E23759353AC /* UIViewController+LookinServer.m */,
+				DF2CB93C42BF103A42317BD1F82B1601 /* UIVisualEffectView+LookinServer.h */,
+				C56B21682EFC81548E96F5707866A316 /* UIVisualEffectView+LookinServer.m */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		ACDE5D135B31443C0ACAE53F5BC35236 /* Pods-YueYue */ = {
+			isa = PBXGroup;
+			children = (
+				A6F19D02F1572B7DB3E38E4A330A6D1F /* Pods-YueYue.modulemap */,
+				F046BAB3FA1242720A65DA69C68CAD7C /* Pods-YueYue-acknowledgements.markdown */,
+				6EDA4B0E66D991021061698CF90B7EDE /* Pods-YueYue-acknowledgements.plist */,
+				11A438B810E45862B5649637A148D04F /* Pods-YueYue-dummy.m */,
+				E779F339B0C95D1B0A567EDFBED8A812 /* Pods-YueYue-umbrella.h */,
+				9F69323C7C80368D5C7A8297D803C03E /* Pods-YueYue.debug.xcconfig */,
+				8F4B2C7F3D4BA8F78A1BEEF1BB114216 /* Pods-YueYue.release.xcconfig */,
+			);
+			name = "Pods-YueYue";
+			path = "Target Support Files/Pods-YueYue";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				510533CB702B33BCA7BAA57639165D95 /* Pods */,
+				51128A54FD681521F481456F76FA30B3 /* Products */,
+				7DC2D98E957653865E3FDFA2D226697A /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		08DDB985EB75DA8181BB89A181B4559B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16059A1D9A991E36FB49E2D1546CDDF2 /* Pods-YueYue-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9969283D0A039AB229F7AF81A9EBD29 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC805837F439CF24A202B0B063630B60 /* CALayer+Lookin.h in Headers */,
+				E69E12A187CAA775C00E892A03EC5E01 /* CALayer+LookinServer.h in Headers */,
+				54B6A508E1531B469FF4A4D7952CE5C8 /* Color+Lookin.h in Headers */,
+				5DFBEF4491D11F45766702971631E8CE /* Image+Lookin.h in Headers */,
+				CE95B441212E56FE74D58BACFAA10308 /* LKS_AttrGroupsMaker.h in Headers */,
+				2918A656DA1BF2D2B8CE2AA6C056014C /* LKS_AttrModificationPatchHandler.h in Headers */,
+				E2394C23702656504D2A29D0CA21C6A6 /* LKS_ConnectionManager.h in Headers */,
+				5BCB80AD5D36B28047F026B39AA5B19A /* LKS_CustomAttrGroupsMaker.h in Headers */,
+				D5FDFA0F9078ECA7DDB05A8B385992E7 /* LKS_CustomAttrModificationHandler.h in Headers */,
+				1DD49ED215BD0DCC2135933B8DEFE3F1 /* LKS_CustomAttrSetterManager.h in Headers */,
+				111FD6B555EFB26143109B14664654BB /* LKS_CustomDisplayItemsMaker.h in Headers */,
+				BC1399430E94EE0B32115FE7D4C26E86 /* LKS_EventHandlerMaker.h in Headers */,
+				B5D1FD66B78CA4A4E2CE580E4C415ED5 /* LKS_ExportManager.h in Headers */,
+				848659D33485FCC990D8703622AE3D45 /* LKS_GestureTargetActionsSearcher.h in Headers */,
+				BA008EB184D7780274A133C90098FB5D /* LKS_Helper.h in Headers */,
+				3FD05CC309366F77299864BFC6E908BC /* LKS_HierarchyDetailsHandler.h in Headers */,
+				F1B53B206190754C6FC9C460AA27B68D /* LKS_HierarchyDisplayItemsMaker.h in Headers */,
+				394B14929DFB4D9324B55EC1D43A28CA /* LKS_InbuiltAttrModificationHandler.h in Headers */,
+				D7BBF5FB0B0CBCE5A73F6A10BF017A03 /* LKS_MultiplatformAdapter.h in Headers */,
+				4C7980F930D6830D4E0952AE3D08DEA3 /* LKS_ObjectRegistry.h in Headers */,
+				0BEFC25437CFC0AF4420EB272132837F /* LKS_RequestHandler.h in Headers */,
+				BF740798312E5D7FBBFD43DE2F76C0BD /* LKS_TraceManager.h in Headers */,
+				C39872F7F8EF101C3DD5B8A99EB7E012 /* LKSConfigManager.h in Headers */,
+				3375710E0E06CB49D44E8048CC251660 /* Lookin_PTChannel.h in Headers */,
+				57620CB99B5DB863AF9EC3BAFB1D799B /* Lookin_PTPrivate.h in Headers */,
+				D8B0F9DDCBB47901374F369D1453B23A /* Lookin_PTProtocol.h in Headers */,
+				883077D6EFA96BCE82FD89442EF3E6EC /* Lookin_PTUSBHub.h in Headers */,
+				A2EAF273BDFD4923AC1593CA522E0312 /* LookinAppInfo.h in Headers */,
+				14CA374AF04388A629D4C6269BFB7281 /* LookinAttribute.h in Headers */,
+				B5D045158F9DBA50EDF8D62771147E23 /* LookinAttributeModification.h in Headers */,
+				08465F6946EB63DDFFCB529D0988759F /* LookinAttributesGroup.h in Headers */,
+				E00D72897CA1A9DA1FBEB6118BC110F3 /* LookinAttributesSection.h in Headers */,
+				56DF718422CB9BCDAEC82D8F9DF1AAB1 /* LookinAttrIdentifiers.h in Headers */,
+				18F5D3EB7FD3D27D55D7708F162479D2 /* LookinAttrType.h in Headers */,
+				F351167A4D4AE8854BEC6E62B39A22E7 /* LookinAutoLayoutConstraint.h in Headers */,
+				3A84BBA0D958CD3FC5D1F311A629CAC2 /* LookinCodingValueType.h in Headers */,
+				38D3826C5729025C582BF34EA2BE1F9A /* LookinConnectionAttachment.h in Headers */,
+				E948D873F65721F45FECEB80152E3146 /* LookinConnectionResponseAttachment.h in Headers */,
+				05D8BD8FBB2C664A81FE34A7744F95A3 /* LookinCustomAttrModification.h in Headers */,
+				01FBFB2AD07E2F3E517518616B912184 /* LookinCustomDisplayItemInfo.h in Headers */,
+				E722AACA9865896AD301694C5EBCB7D7 /* LookinDashboardBlueprint.h in Headers */,
+				352696FBB9B5B37A1375AA6A8989C191 /* LookinDefines.h in Headers */,
+				2749739CEAD2F62AA996B60EDEB57782 /* LookinDisplayItem.h in Headers */,
+				2562C7895EBA065780C607541F31F265 /* LookinDisplayItemDetail.h in Headers */,
+				C8BDF5C4A0C3DAAD6C986F130E554027 /* LookinEventHandler.h in Headers */,
+				34DD10A7FE31CCD338D4D010BB3809C3 /* LookinHierarchyFile.h in Headers */,
+				4779A2CBE6C89109AF127E866FC6F93D /* LookinHierarchyInfo.h in Headers */,
+				DB39E7B139EAEAA54AABBBE22D75DC35 /* LookinIvarTrace.h in Headers */,
+				5A8900C6E708EBB11AFA30EAB25F8F2C /* LookinObject.h in Headers */,
+				122F9F3E50608F6B3526773503E45FCD /* LookinServer.h in Headers */,
+				08B077B4C3B247D42FE50D3E9409C24A /* LookinServer-umbrella.h in Headers */,
+				4355301E4A57B5087C344F1E98B70BDE /* LookinServerDefines.h in Headers */,
+				8FE01075D778FCE698009B9A79ED922A /* LookinStaticAsyncUpdateTask.h in Headers */,
+				79FE373184989132F7E034C2085ABCD9 /* LookinTuple.h in Headers */,
+				91EC0626F6AEFFB50E24DD078B9EDECA /* LookinWeakContainer.h in Headers */,
+				EE55CED9E208D6E6C31B353DF04EB773 /* NSArray+Lookin.h in Headers */,
+				B40B619D9139563C43FC8BDA774CF3C2 /* NSObject+Lookin.h in Headers */,
+				CE3A1686BB4B6266527992D95FEE90A2 /* NSObject+LookinServer.h in Headers */,
+				06F0AEF52F5997143F486FA2FCFFE85F /* NSSet+Lookin.h in Headers */,
+				540FB57CF2BFA486CE6AEAF11BD81761 /* NSString+Lookin.h in Headers */,
+				CCF1942C78AA3794B1965490B7594BE1 /* Peertalk.h in Headers */,
+				9A5B54D1BEAF255FAF342C0C50DD2512 /* UIBlurEffect+LookinServer.h in Headers */,
+				C579E0EC7BA31F037BE8CDFA32CE242D /* UIColor+LookinServer.h in Headers */,
+				EBA10C33CA6F8DC934E256431AF6DC73 /* UIImage+LookinServer.h in Headers */,
+				154319B7739E65ED5342F434648E607B /* UIImageView+LookinServer.h in Headers */,
+				C3FC74FCA265DCC395BF2CB5C5A3A4DF /* UILabel+LookinServer.h in Headers */,
+				1D483082F0AF7C051D9BAFABC93E5B90 /* UITableView+LookinServer.h in Headers */,
+				11D1683B027EBACE8A3DA91E05423FED /* UITextField+LookinServer.h in Headers */,
+				64A41EB44A4CB488735828B2501A63FF /* UITextView+LookinServer.h in Headers */,
+				EDA2142918119453AA5AF33FEE97AF10 /* UIView+LookinServer.h in Headers */,
+				78187633659C8E224D3EA86C63AECE1D /* UIViewController+LookinServer.h in Headers */,
+				334162B2FAD590BD4221E5BA0F3FDB39 /* UIVisualEffectView+LookinServer.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		489C884E814988E537D95FB9C1B26E4D /* Pods-YueYue */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F820C4D59044FF1F965C8C369610EA68 /* Build configuration list for PBXNativeTarget "Pods-YueYue" */;
+			buildPhases = (
+				08DDB985EB75DA8181BB89A181B4559B /* Headers */,
+				1A1465224219AC66940B15AE298A5909 /* Sources */,
+				6A06D42AF9EF5E01F538EED62E42DA6A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2FCCC19C1088D41892B98DCE9216D740 /* PBXTargetDependency */,
+			);
+			name = "Pods-YueYue";
+			productName = "Pods-YueYue";
+			productReference = 91C693A771CFDFDCACDD301BDC00096A /* Pods-YueYue */;
+			productType = "com.apple.product-type.library.static";
+		};
+		638FEAAFC575BB76BC6AC055CDDA3506 /* LookinServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2DD5B1BC0C194774BE0E317DC6533492 /* Build configuration list for PBXNativeTarget "LookinServer" */;
+			buildPhases = (
+				F9969283D0A039AB229F7AF81A9EBD29 /* Headers */,
+				63E29F6375012F0672819A90080EC596 /* Sources */,
+				95E2ED8AAFABBEACB17E3C7E8722E18B /* Frameworks */,
+				A15BDBA1DB28EB011960F78244FBF112 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LookinServer;
+			productName = LookinServer;
+			productReference = 25664483ABF4DC8EC03E7472AA04333B /* LookinServer */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 51128A54FD681521F481456F76FA30B3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				638FEAAFC575BB76BC6AC055CDDA3506 /* LookinServer */,
+				489C884E814988E537D95FB9C1B26E4D /* Pods-YueYue */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A15BDBA1DB28EB011960F78244FBF112 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/LookinServer/LookinServer.modulemap",
+				"${PODS_ROOT}/Headers/Public/LookinServer/LookinServer-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/LookinServer-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/LookinServer/LookinServer.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/LookinServer/LookinServer-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A1465224219AC66940B15AE298A5909 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D0D65960401456E6EE0966D9017D71C /* Pods-YueYue-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63E29F6375012F0672819A90080EC596 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				936478FA02561E9A2F8099626E317D2C /* CALayer+Lookin.m in Sources */,
+				E383739DF950BC97CD0D01DC65BCF223 /* CALayer+LookinServer.m in Sources */,
+				E7905F322F82503F2BFFA4B3D285C8BB /* Color+Lookin.m in Sources */,
+				C5EBA2F9D23EA747D902A9E39A3BCF99 /* Image+Lookin.m in Sources */,
+				54D083FC6FA638E20926DFB3E4C42D73 /* LKS_AttrGroupsMaker.m in Sources */,
+				D6FFF87CCF8B94867EA668ACF0E50182 /* LKS_AttrModificationPatchHandler.m in Sources */,
+				A96BAF06C0713B779C8381BB42B99C3D /* LKS_ConnectionManager.m in Sources */,
+				E0E2E9AC576A866A16C5432685BFE3E0 /* LKS_CustomAttrGroupsMaker.m in Sources */,
+				3774107588F234211A490198DF28C2A6 /* LKS_CustomAttrModificationHandler.m in Sources */,
+				979514F9EAE7FBE67FB2B5C3E376C50D /* LKS_CustomAttrSetterManager.m in Sources */,
+				2AA4880B1AFCEF117421A996660B2049 /* LKS_CustomDisplayItemsMaker.m in Sources */,
+				ABC32F76F1B3FFCF1F37DB6663A784EE /* LKS_EventHandlerMaker.m in Sources */,
+				2F4CEE32E6542869A5BA2C603065D237 /* LKS_ExportManager.m in Sources */,
+				73AB229E7F732C90B87C046E65EA680E /* LKS_GestureTargetActionsSearcher.m in Sources */,
+				B0346EF966DDD1221CCD50AD68263AE9 /* LKS_Helper.m in Sources */,
+				F62679993BC727BD8070FE1C63ADAC1B /* LKS_HierarchyDetailsHandler.m in Sources */,
+				279A07E3050A15AF05FDBF87496A97C4 /* LKS_HierarchyDisplayItemsMaker.m in Sources */,
+				F99DD13138F100B0817A306719EB8CAF /* LKS_InbuiltAttrModificationHandler.m in Sources */,
+				8F1604A13219AF6A6E3031321F873090 /* LKS_MultiplatformAdapter.m in Sources */,
+				A27B5F44C15E49FBACAC0C6BB0BA37FB /* LKS_ObjectRegistry.m in Sources */,
+				D434E83FD60870AFE30349C0A6D04766 /* LKS_RequestHandler.m in Sources */,
+				959EED61E982AAD0A8FBBCEFC1E8A973 /* LKS_SwiftTraceManager.swift in Sources */,
+				DBFB5F6457E912A3B6880BAC8E50BB63 /* LKS_TraceManager.m in Sources */,
+				58B2A627F6F2AF959999D9C0C3CDE12C /* LKSConfigManager.m in Sources */,
+				B25DF914C3FFAE3BCB6A0236BD8E35A6 /* Lookin_PTChannel.m in Sources */,
+				C87B6EBA5CE5DC4C8886545F94CC8582 /* Lookin_PTProtocol.m in Sources */,
+				3212E23CFA7823EBA720DAC183C29A25 /* Lookin_PTUSBHub.m in Sources */,
+				E798C0B41BB6DBAFF415209B1FEA2508 /* LookinAppInfo.m in Sources */,
+				66053BC2D968270B67504F32B7F0A4B3 /* LookinAttribute.m in Sources */,
+				627B89B0BD86BD13CAE07D536992D686 /* LookinAttributeModification.m in Sources */,
+				CE6EC85EE33A06EE6462D52B73916C66 /* LookinAttributesGroup.m in Sources */,
+				CEE699FC7DFB940FF6FD7F186795B504 /* LookinAttributesSection.m in Sources */,
+				CDFABF3E2FB09C944B81A8A01481EE9B /* LookinAttrIdentifiers.m in Sources */,
+				B9DDB60645896D9326157D4D88FB131B /* LookinAutoLayoutConstraint.m in Sources */,
+				0190325171136806FB0C493FE01F5E98 /* LookinConnectionAttachment.m in Sources */,
+				59DAEDEA852E9D9E25D8F2ABCDEC48E2 /* LookinConnectionResponseAttachment.m in Sources */,
+				3F2FB8194727DEDE541277D5A2667B90 /* LookinCustomAttrModification.m in Sources */,
+				E5A13E6DF5FCA20CB23F772BB61A5C77 /* LookinCustomDisplayItemInfo.m in Sources */,
+				E86DBEAF25228AEDAF71D4F3CEE07156 /* LookinDashboardBlueprint.m in Sources */,
+				F6115D265753FD446BA3C49CB566ECE4 /* LookinDisplayItem.m in Sources */,
+				998FBD56C3A4D0887E9700560389B88C /* LookinDisplayItemDetail.m in Sources */,
+				6F5FC3B94DDA093641A93A6BFCF08D0E /* LookinEventHandler.m in Sources */,
+				17B2F6E80D07F832DEAA76FFCB8B9ED5 /* LookinHierarchyFile.m in Sources */,
+				A8C37F077E35284B6C5B12B382441200 /* LookinHierarchyInfo.m in Sources */,
+				5FA039AC2CC427F230D6BEFBFA7D07FB /* LookinIvarTrace.m in Sources */,
+				759F218B01B48F1177F4F4C067EC1BC7 /* LookinObject.m in Sources */,
+				67E57CFC464DCB1984248F185848B9F9 /* LookinServer-dummy.m in Sources */,
+				3F4E0A0FE35516CB42946A68CA6784B5 /* LookinStaticAsyncUpdateTask.m in Sources */,
+				FEC77E62C2305FA69341B2AB7D844D7E /* LookinTuple.m in Sources */,
+				BC710293FCA50BC27AF3B7A8D35FBAB8 /* LookinWeakContainer.m in Sources */,
+				62AA33CC85998832F92A3349077D0FD9 /* NSArray+Lookin.m in Sources */,
+				FBA9C65B436FF4AC369F7308DE8543A0 /* NSObject+Lookin.m in Sources */,
+				EEB6603C0AB99C0A8D3B453516393A9F /* NSObject+LookinServer.m in Sources */,
+				EA49916CDE668F82ACA680B3F282FA45 /* NSSet+Lookin.m in Sources */,
+				C9EDDFF75997808FBC6C66E44FD34FA0 /* NSString+Lookin.m in Sources */,
+				BE92828877A2045AB71BFF4DD79B3BCC /* UIBlurEffect+LookinServer.m in Sources */,
+				BA411D18395CC81E9035ECAD2C2F054B /* UIColor+LookinServer.m in Sources */,
+				C67E24FDE68091EAC4B32A7C8FB352A6 /* UIImage+LookinServer.m in Sources */,
+				53FBDFB4F9396DFC3B117E51C54ABFFB /* UIImageView+LookinServer.m in Sources */,
+				6960CADEE1FCA09203685D4D077FB94C /* UILabel+LookinServer.m in Sources */,
+				E8EFA7495B383B01BF7D3D5DED1F11AE /* UITableView+LookinServer.m in Sources */,
+				BB9F47292867130DFA0FA650A7620247 /* UITextField+LookinServer.m in Sources */,
+				F00D6B41220E3223211F4A4DF728B9D1 /* UITextView+LookinServer.m in Sources */,
+				6DADFFF6053188E8FD1EED09DBB616EA /* UIView+LookinServer.m in Sources */,
+				6C7833CE97CAD011B05AFAF9691CCF33 /* UIViewController+LookinServer.m in Sources */,
+				CD5CBDD83FF5B56CF44CE248B1884318 /* UIVisualEffectView+LookinServer.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2FCCC19C1088D41892B98DCE9216D740 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = LookinServer;
+			target = 638FEAAFC575BB76BC6AC055CDDA3506 /* LookinServer */;
+			targetProxy = CFE92D7AEA77376FD47AA9C897B2CF09 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		143A2AC3470873E45357C2B7EBC49138 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F69323C7C80368D5C7A8297D803C03E /* Pods-YueYue.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YueYue/Pods-YueYue.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1CF55A98CB3E074CED95131DDF2E0888 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1FB5791EA6B5CF51F12882729E743957 /* LookinServer.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/LookinServer/LookinServer-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MODULEMAP_FILE = Headers/Public/LookinServer/LookinServer.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = LookinServer;
+				PRODUCT_NAME = LookinServer;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		72587612F808BB919FDFACFE026C5156 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8F4B2C7F3D4BA8F78A1BEEF1BB114216 /* Pods-YueYue.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-YueYue/Pods-YueYue.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		84664507EDFB1D0773AB997693643103 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 283CA7D8C4FC364829AF60706F1949E3 /* LookinServer.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/LookinServer/LookinServer-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MODULEMAP_FILE = Headers/Public/LookinServer/LookinServer.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = LookinServer;
+				PRODUCT_NAME = LookinServer;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9248FB869881F9B39BE18C435BA3B865 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		EB120F3E76B717F0894562179A7F72CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2DD5B1BC0C194774BE0E317DC6533492 /* Build configuration list for PBXNativeTarget "LookinServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84664507EDFB1D0773AB997693643103 /* Debug */,
+				1CF55A98CB3E074CED95131DDF2E0888 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB120F3E76B717F0894562179A7F72CC /* Debug */,
+				9248FB869881F9B39BE18C435BA3B865 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F820C4D59044FF1F965C8C369610EA68 /* Build configuration list for PBXNativeTarget "Pods-YueYue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				143A2AC3470873E45357C2B7EBC49138 /* Debug */,
+				72587612F808BB919FDFACFE026C5156 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

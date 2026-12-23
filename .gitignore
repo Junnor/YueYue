@@ -1,0 +1,10 @@
+# Keep the folder required by Xcode, but never track local songs.
+/Music/*
+!/Music/.gitkeep
+
+# Local Finder and Xcode state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+/DerivedData/
+/build/

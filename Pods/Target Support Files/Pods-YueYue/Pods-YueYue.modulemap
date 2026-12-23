@@ -1,0 +1,6 @@
+module Pods_YueYue {
+  umbrella header "Pods-YueYue-umbrella.h"
+
+  export *
+  module * { export * }
+}

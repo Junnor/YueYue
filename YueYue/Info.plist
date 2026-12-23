@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>$(INFOPLIST_KEY_CFBundleDisplayName)</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>$(INFOPLIST_KEY_CFBundleDisplayName)</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>CFBundleDocumentTypes</key>
+    <array><dict>
+        <key>CFBundleTypeName</key><string>音乐</string>
+        <key>CFBundleTypeRole</key><string>Viewer</string>
+        <key>LSHandlerRank</key><string>Alternate</string>
+        <key>LSItemContentTypes</key><array>
+            <string>public.audio</string><string>public.mp3</string>
+            <string>public.mpeg-4-audio</string><string>com.microsoft.waveform-audio</string>
+            <string>public.flac</string><string>public.aiff-audio</string>
+        </array>
+    </dict></array>
+    <key>LSSupportsOpeningDocumentsInPlace</key><true/>
+    <key>UIBackgroundModes</key><array><string>audio</string></array>
+    <key>UILaunchScreen</key><dict/>
+    <key>UIApplicationSceneManifest</key><dict>
+       <key>UIApplicationSupportsMultipleScenes</key><false/>
+       <key>UISceneConfigurations</key>
+       <dict>
+           <key>UIWindowSceneSessionRoleApplication</key>
+           <array><dict>
+               <key>UISceneConfigurationName</key><string>Default Configuration</string>
+               <key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+           </dict></array>
+       </dict>
+    </dict>
+    <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+</dict>
+</plist>

@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16C1F12C3CBAA6095DAF96A5 /* MusicView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A30B83D3B7FB656FCA84A7 /* MusicView.swift */; };
+		364AC8570F4C6C3C9FE17418 /* YueYueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FD2E1EA6650E7D7235D41BB /* YueYueTests.swift */; };
+		72A609C42EF19C6D205A1BE9 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FB688A7AE902C4C9BAB6FF3 /* Library.swift */; };
+		7D5D0DB676D77D56ED6516CA /* libPods-YueYue.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FBA32EC3FD80766A035E567E /* libPods-YueYue.a */; };
+		A9DECC284CA819574DFD77C5 /* PlaybackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09C65403AE4B8763B27FD3D /* PlaybackView.swift */; };
+		AB8F8DE2C7089631B9EC420F /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968699D6595F4F8048D59E50 /* Player.swift */; };
+		AF6B509F699C923D6F6D77EE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 147ED8E95FCCD67791B1F2B4 /* Foundation.framework */; };
+		DE65791B9A0D5D02612B0FB8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 71F0FF49CC5FD15C4C87DEFC /* Assets.xcassets */; };
+		E46237169D46F28C7C45CDED /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 147ED8E95FCCD67791B1F2B4 /* Foundation.framework */; };
+		FC3917ACEF0293BC9D62FD99 /* Music in Resources */ = {isa = PBXBuildFile; fileRef = 7E102CB169D2A7896E370460 /* Music */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C5977FFEAB6223F489FD605F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8804BB140CF02F3F79CA0A84 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D42F4D51548C11684CD0F370;
+			remoteInfo = YueYue;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		147ED8E95FCCD67791B1F2B4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3E78E06A25D1411A34DBB818 /* YueYueTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YueYueTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		41C27272EDA2EA8BBA7297FA /* Pods-YueYue.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YueYue.debug.xcconfig"; path = "Target Support Files/Pods-YueYue/Pods-YueYue.debug.xcconfig"; sourceTree = "<group>"; };
+		5FD2E1EA6650E7D7235D41BB /* YueYueTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = YueYueTests.swift; sourceTree = "<group>"; };
+		6F37829DCD6260255E233006 /* YueYue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YueYue.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71F0FF49CC5FD15C4C87DEFC /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7E102CB169D2A7896E370460 /* Music */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Music; sourceTree = "<group>"; };
+		7FB688A7AE902C4C9BAB6FF3 /* Library.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		968699D6595F4F8048D59E50 /* Player.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		B5C3CF3042EF5DCCE992FC04 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BFCA72281C06B5871A5700FB /* Pods-YueYue.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YueYue.release.xcconfig"; path = "Target Support Files/Pods-YueYue/Pods-YueYue.release.xcconfig"; sourceTree = "<group>"; };
+		F09C65403AE4B8763B27FD3D /* PlaybackView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaybackView.swift; sourceTree = "<group>"; };
+		F3A30B83D3B7FB656FCA84A7 /* MusicView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicView.swift; sourceTree = "<group>"; };
+		FBA32EC3FD80766A035E567E /* libPods-YueYue.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-YueYue.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4226A8ACDAE7411F78E14BCA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E46237169D46F28C7C45CDED /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D325DAD6F485792625137A1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6B509F699C923D6F6D77EE /* Foundation.framework in Frameworks */,
+				7D5D0DB676D77D56ED6516CA /* libPods-YueYue.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05AC0892B145169DDE5D136E /* YueYue */ = {
+			isa = PBXGroup;
+			children = (
+				7FB688A7AE902C4C9BAB6FF3 /* Library.swift */,
+				F3A30B83D3B7FB656FCA84A7 /* MusicView.swift */,
+				F09C65403AE4B8763B27FD3D /* PlaybackView.swift */,
+				968699D6595F4F8048D59E50 /* Player.swift */,
+				B5C3CF3042EF5DCCE992FC04 /* Info.plist */,
+				71F0FF49CC5FD15C4C87DEFC /* Assets.xcassets */,
+			);
+			path = YueYue;
+			sourceTree = "<group>";
+		};
+		51D193920F7B70081A007A45 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C4B945F26DB8D8A85F93AF0E /* iOS */,
+				FBA32EC3FD80766A035E567E /* libPods-YueYue.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5256FAD07FA6BB2ED6CEA762 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BFCA72281C06B5871A5700FB /* Pods-YueYue.release.xcconfig */,
+				41C27272EDA2EA8BBA7297FA /* Pods-YueYue.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		5D601B9A55B063CC35557EE1 = {
+			isa = PBXGroup;
+			children = (
+				C6048D8165ACFB802CB52CDF /* Products */,
+				51D193920F7B70081A007A45 /* Frameworks */,
+				05AC0892B145169DDE5D136E /* YueYue */,
+				7E102CB169D2A7896E370460 /* Music */,
+				EB9144FFBE09F1F1A43B8D7D /* YueYueTests */,
+				5256FAD07FA6BB2ED6CEA762 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		C4B945F26DB8D8A85F93AF0E /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				147ED8E95FCCD67791B1F2B4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		C6048D8165ACFB802CB52CDF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6F37829DCD6260255E233006 /* YueYue.app */,
+				3E78E06A25D1411A34DBB818 /* YueYueTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EB9144FFBE09F1F1A43B8D7D /* YueYueTests */ = {
+			isa = PBXGroup;
+			children = (
+				5FD2E1EA6650E7D7235D41BB /* YueYueTests.swift */,
+			);
+			path = YueYueTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		563025D50A1ED815DB760CDC /* YueYueTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5B88B5A0231B027FCD306BB /* Build configuration list for PBXNativeTarget "YueYueTests" */;
+			buildPhases = (
+				89E4F7C160B60BC09E2D3D4E /* Sources */,
+				4226A8ACDAE7411F78E14BCA /* Frameworks */,
+				9AF0110AAC1DA197BA5F4310 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7DCEA7DAFE7DA2475D50998 /* PBXTargetDependency */,
+			);
+			name = YueYueTests;
+			productName = YueYueTests;
+			productReference = 3E78E06A25D1411A34DBB818 /* YueYueTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D42F4D51548C11684CD0F370 /* YueYue */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 937B8AC09957FED7DF01AD11 /* Build configuration list for PBXNativeTarget "YueYue" */;
+			buildPhases = (
+				012AFE0D1439D9C25D3C663F /* [CP] Check Pods Manifest.lock */,
+				48B9016470F81118A0CD843C /* Sources */,
+				D325DAD6F485792625137A1B /* Frameworks */,
+				36BED240AEC69C4109791F57 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YueYue;
+			productName = YueYue;
+			productReference = 6F37829DCD6260255E233006 /* YueYue.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8804BB140CF02F3F79CA0A84 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					563025D50A1ED815DB760CDC = {
+						ProvisioningStyle = Automatic;
+					};
+					D42F4D51548C11684CD0F370 = {
+						DevelopmentTeam = PE9T4WTY22;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 88E9AAABA8EFCDF2326BBA47 /* Build configuration list for PBXProject "YueYue" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				Base,
+				en,
+			);
+			mainGroup = 5D601B9A55B063CC35557EE1;
+			productRefGroup = C6048D8165ACFB802CB52CDF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D42F4D51548C11684CD0F370 /* YueYue */,
+				563025D50A1ED815DB760CDC /* YueYueTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		36BED240AEC69C4109791F57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC3917ACEF0293BC9D62FD99 /* Music in Resources */,
+				DE65791B9A0D5D02612B0FB8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9AF0110AAC1DA197BA5F4310 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		012AFE0D1439D9C25D3C663F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-YueYue-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		48B9016470F81118A0CD843C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72A609C42EF19C6D205A1BE9 /* Library.swift in Sources */,
+				16C1F12C3CBAA6095DAF96A5 /* MusicView.swift in Sources */,
+				A9DECC284CA819574DFD77C5 /* PlaybackView.swift in Sources */,
+				AB8F8DE2C7089631B9EC420F /* Player.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89E4F7C160B60BC09E2D3D4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				364AC8570F4C6C3C9FE17418 /* YueYueTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A7DCEA7DAFE7DA2475D50998 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YueYue;
+			target = D42F4D51548C11684CD0F370 /* YueYue */;
+			targetProxy = C5977FFEAB6223F489FD605F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2DBE877607783FD38AD05B90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41C27272EDA2EA8BBA7297FA /* Pods-YueYue.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PE9T4WTY22;
+				INFOPLIST_FILE = YueYue/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "音悦";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.zz.yueyue.music;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6D20D9970891750B4EF0C7A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		895DBFED6375AB2AD444F828 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BFCA72281C06B5871A5700FB /* Pods-YueYue.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PE9T4WTY22;
+				INFOPLIST_FILE = YueYue/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "音悦";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.zz.yueyue.music;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		91434CC44CA732EF8410CAEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.zz.yueyue.music.tests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YueYue.app/YueYue";
+			};
+			name = Debug;
+		};
+		9A46B229923F590A0C519CAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.zz.yueyue.music.tests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YueYue.app/YueYue";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA766220447F658C0663890A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88E9AAABA8EFCDF2326BBA47 /* Build configuration list for PBXProject "YueYue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA766220447F658C0663890A /* Debug */,
+				6D20D9970891750B4EF0C7A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		937B8AC09957FED7DF01AD11 /* Build configuration list for PBXNativeTarget "YueYue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				895DBFED6375AB2AD444F828 /* Release */,
+				2DBE877607783FD38AD05B90 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5B88B5A0231B027FCD306BB /* Build configuration list for PBXNativeTarget "YueYueTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A46B229923F590A0C519CAF /* Release */,
+				91434CC44CA732EF8410CAEC /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8804BB140CF02F3F79CA0A84 /* Project object */;
+}
