@@ -38,7 +38,9 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     func connect(_ scene: UIWindowScene) {
         guard window == nil else { return }
         let window = UIWindow(windowScene: scene)
-        window.rootViewController = UINavigationController(rootViewController: MusicViewController(player: player))
+        let navigation = UINavigationController(rootViewController: MusicViewController(player: player))
+        navigation.setNavigationBarHidden(true, animated: false)
+        window.rootViewController = navigation
         window.tintColor = .coral
         self.window = window
         window.makeKeyAndVisible()
@@ -261,6 +263,8 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
     private let player: Player
     private var subscriptions = Set<AnyCancellable>()
     private let titleBar = UIView()
+    private lazy var pageBar = UINavigationBar()
+    private let pageItem = UINavigationItem()
     private let search = UISearchTextField()
     private let find = UIButton(type: .system)
     private let table = UITableView()
@@ -324,7 +328,15 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
         titleBar.addSubview(find)
         find.symbol("magnifyingglass", "搜索")
         find.onTap { [weak self] in self?.showSearch() }
-        navigationItem.backButtonDisplayMode = .minimal
+        // Keep the bar in the same moving view as the list during interactive back navigation.
+        if !isHome {
+            let back = UIBarButtonItem(image: UIImage(systemName: "chevron.backward"),
+                primaryAction: UIAction { [weak self] _ in self?.navigationController?.popViewController(animated: true) })
+            back.accessibilityLabel = "返回"
+            pageItem.leftBarButtonItem = back
+            pageBar.tintColor = .label
+            view.addSubview(pageBar)
+        }
         if isSearch {
             search.frame = CGRect(x: 0, y: 0, width: 340, height: 38)
             search.autoresizingMask = .flexibleWidth
@@ -333,8 +345,8 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
             search.clearButtonMode = .whileEditing
             search.addTarget(self, action: #selector(queryChanged), for: .editingChanged)
             search.addTarget(self, action: #selector(commitSearch), for: .editingDidEndOnExit)
-            navigationItem.titleView = search
-            navigationItem.rightBarButtonItem = UIBarButtonItem(title: "搜索", primaryAction: UIAction { [weak self] _ in
+            pageItem.titleView = search
+            pageItem.rightBarButtonItem = UIBarButtonItem(title: "搜索", primaryAction: UIAction { [weak self] _ in
                 self?.commitSearch()
             })
             history.axis = .vertical
@@ -342,9 +354,9 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
             header.addSubview(history)
             buildHistory()
         } else if let key = selectedFolder {
-            navigationItem.rightBarButtonItem = UIBarButtonItem(image: UIImage(systemName: "magnifyingglass"),
+            pageItem.rightBarButtonItem = UIBarButtonItem(image: UIImage(systemName: "magnifyingglass"),
                 primaryAction: UIAction { [weak self] _ in self?.showSearch() })
-            navigationItem.rightBarButtonItem?.accessibilityLabel = "搜索合集"
+            pageItem.rightBarButtonItem?.accessibilityLabel = "搜索合集"
             folderTitle.text = player.folderName(key)
             folderTitle.numberOfLines = 2
             folderCover.layer.cornerRadius = 12
@@ -362,6 +374,7 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
             table.panGestureRecognizer.require(toFail: pagePan)
         }
 
+        if !isHome { pageBar.setItems([pageItem], animated: false) }
         table.delegate = self
         table.dataSource = self
         table.rowHeight = SongCell.rowHeight
@@ -469,23 +482,14 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
         }
     }
 
-    override func viewWillAppear(_ animated: Bool) {
-        super.viewWillAppear(animated)
-        if isHome { titleBar.isHidden = false }
-        // The pushed page slides in, but the navigation buttons stay at their final positions.
-        navigationController?.setNavigationBarHidden(isHome, animated: isHome && animated)
-    }
-
-    override func viewWillDisappear(_ animated: Bool) {
-        super.viewWillDisappear(animated)
-        // Avoid drawing the home title under the incoming back button.
-        if isHome, navigationController?.topViewController !== self {
-            titleBar.isHidden = true
-        }
-    }
-
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+        if let navigation = navigationController, navigation.isNavigationBarHidden {
+            for gesture in [navigation.interactivePopGestureRecognizer, navigation.interactiveContentPopGestureRecognizer] {
+                gesture?.delegate = self
+                gesture?.isEnabled = !isHome
+            }
+        }
         if isSearch && (search.text ?? "").isEmpty { search.becomeFirstResponder() }
     }
 
@@ -495,7 +499,14 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
         let w = safe.width
         titleBar.frame = CGRect(x: 0, y: safe.minY, width: w, height: 58)
         find.frame = CGRect(x: w - 60, y: 7, width: 44, height: 44)
-        let top = isHome ? titleBar.frame.maxY : safe.minY
+        let top: CGFloat
+        if isHome {
+            top = titleBar.frame.maxY
+        } else {
+            let height = pageBar.sizeThatFits(safe.size).height
+            pageBar.frame = CGRect(x: safe.minX, y: safe.minY, width: w, height: height)
+            top = pageBar.frame.maxY
+        }
         mini.frame = MiniPlayer.barFrame(in: view)
         let listBottom = mini.isHidden ? safe.maxY : mini.frame.midY
         table.frame = CGRect(x: 0, y: top, width: w, height: max(0, listBottom - top))
@@ -567,7 +578,7 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
         let pinned = scrollView.contentOffset.y >= header.bounds.height - 0.5
         if let key = selectedFolder, !isSearch {
             let title = pinned ? player.folderName(key) : nil
-            if navigationItem.title != title { navigationItem.title = title }
+            if pageItem.title != title { pageItem.title = title }
         }
         strip.layer.shadowOpacity = pinned ? 0.07 : 0
     }
@@ -654,6 +665,15 @@ final class MusicViewController: UIViewController, UITableViewDataSource, UITabl
     }
 
     func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        if let navigation = navigationController,
+           gestureRecognizer === navigation.interactivePopGestureRecognizer ||
+           gestureRecognizer === navigation.interactiveContentPopGestureRecognizer {
+            guard navigation.topViewController === self, navigation.viewControllers.count > 1,
+                  navigation.transitionCoordinator == nil, !table.isEditing else { return false }
+            guard let pan = gestureRecognizer as? UIPanGestureRecognizer else { return true }
+            let velocity = pan.velocity(in: view)
+            return velocity.x > abs(velocity.y)
+        }
         guard gestureRecognizer === pagePan, !table.isEditing, pageSlide == nil,
               !player.tracks.isEmpty else { return false }
         let velocity = pagePan.velocity(in: view)
